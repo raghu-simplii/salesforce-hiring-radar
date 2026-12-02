@@ -163,3 +163,14 @@ Recorded so the next run can repeat it instead of rediscovering it.
 - **Not refreshed:** `STAFFING_CONTACTS` — still the 2026-09-16 ZoomInfo pull
   for the earlier leads. `DATA.contacts_end_date` drives an amber banner
   saying so; `DATA.staffing_end_date` does the same for the leads.
+
+## 2026-12-02 refresh
+
+Same method as 2026-11-15, one session, raw rows in
+`scans/linkedin-2026-12-02.txt` (company and staffing searches together;
+staffing rows are tagged `SL-`) and `scans/staffing-ziprecruiter-2026-12-02.txt`.
+Indeed still not scanned. Contacts tab still the 2026-09-16 pull.
+
+Parsing note: some titles and company names contain `|`, which is also the
+column separator. Rows with more than six fields are re-split around the
+known tracked-company name.
