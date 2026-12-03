@@ -125,6 +125,7 @@ a:hover { text-decoration: underline; }
   font-size: 14.5px; line-height: 1.55;
   background: var(--gold); color: #1c1403;
 }
+.stale[hidden] { display: none; }
 .stale[data-level="critical"] { background: #b3261e; color: #fff6f4; }
 .stale .dot {
   flex: 0 0 auto; width: 9px; height: 9px; border-radius: 50%;
@@ -16626,8 +16627,8 @@ const DATA = {
   },
   "staffing_end_date": "2026-12-02",
   "staffing_end_date_display": "Dec 2, 2026",
-  "contacts_end_date": "2026-09-16",
-  "contacts_end_date_display": "Sep 16, 2026"
+  "contacts_end_date": "2026-12-02",
+  "contacts_end_date_display": "Dec 2, 2026"
 };
 const STAFFING_LEADS = [
   {
@@ -17585,49 +17586,184 @@ const STAFFING_LEADS = [
 ];
 const STAFFING_CONTACTS = [
   {
-    "company": "Holmes Murphy & Associates",
-    "domain": "holmesmurphy.com",
-    "name": "Jodi Sturgeon",
-    "title": "Assistant VP, Information Technology & Data, PC",
+    "company": "Pond Lehocky Giordano Inc.",
+    "domain": "",
+    "name": "Chase Murtaugh",
+    "title": "Chief Technology Officer",
     "department": "Information Technology",
-    "phone_direct": "(515) 223-6917",
-    "phone_mobile": "(515) 381-7414",
-    "phone_hq": "(800) 247-7756",
-    "email": "jsturgeon@holmesmurphy.co\u2026 (truncated in ZoomInfo UI; domain shown as holmesmurphy.com)",
-    "city_state": "Texas, United States (local); HQ Waukee, Iowa",
-    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/3039490923/contact-profile",
-    "pulled_from": "ZoomInfo",
-    "notes": "Search: ZoomInfo Advanced Search, company = Holmes Murphy & Associates, job title keywords 'Salesforce' + 'Information Technology' -> 14 contacts. Chosen 3 are the senior IT leaders most likely to own/decide a Salesforce Administrator hire. Other relevant names seen (not opened): Christopher Huebner (Senior Salesforce Administrator), Kevin Cutsforth (Salesforce Administrator II), Darien Wadle (LI Salesforce Administrator), Juan Hoyos (Salesforce Administrator), Darci Janssen (Program Manager, Information Technology), Alissa Mangae (Manager, Information Technology), Jessica E. Donahue (IT Technical Delivery Coordinator). No Export used (14 export credits remain). All values read from ZoomInfo screen; nothing inferred except noted truncated email. Original tab had crashed (Aw Snap, error code 9) and was recovered by Reload."
-  },
-  {
-    "company": "Holmes Murphy & Associates",
-    "domain": "holmesmurphy.com",
-    "name": "Jody Schippers",
-    "title": "Director, Information Technology Delivery Management",
-    "department": "Information Technology",
-    "phone_direct": "(515) 974-4654",
+    "phone_direct": "",
     "phone_mobile": "",
-    "phone_hq": "(800) 247-7756",
-    "email": "schippers@holmesmurphy.com",
-    "city_state": "Waukee, Iowa, United States (HQ)",
-    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/17340504583/contact-profile",
-    "pulled_from": "ZoomInfo",
-    "notes": "Search: ZoomInfo Advanced Search, company = Holmes Murphy & Associates, job title keywords 'Salesforce' + 'Information Technology' -> 14 contacts. Chosen 3 are the senior IT leaders most likely to own/decide a Salesforce Administrator hire. Other relevant names seen (not opened): Christopher Huebner (Senior Salesforce Administrator), Kevin Cutsforth (Salesforce Administrator II), Darien Wadle (LI Salesforce Administrator), Juan Hoyos (Salesforce Administrator), Darci Janssen (Program Manager, Information Technology), Alissa Mangae (Manager, Information Technology), Jessica E. Donahue (IT Technical Delivery Coordinator). No Export used (14 export credits remain). All values read from ZoomInfo screen; nothing inferred except noted truncated email. Original tab had crashed (Aw Snap, error code 9) and was recovered by Reload."
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Philadelphia, PA (On-site)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
   },
   {
-    "company": "Holmes Murphy & Associates",
-    "domain": "holmesmurphy.com",
-    "name": "Chad M. Smit",
-    "title": "Director, Information Technology Support",
+    "company": "Convoy of Hope",
+    "domain": "",
+    "name": "Flo Montgomery",
+    "title": "Director, Donor Engagement",
+    "department": "Fundraising / Marketing",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Springfield, MO",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Convoy of Hope",
+    "domain": "",
+    "name": "Colton Shrader",
+    "title": "Project Manager, Information Technology",
     "department": "Information Technology",
-    "phone_direct": "(515) 381-7467",
-    "phone_mobile": "(515) 229-9475",
-    "phone_hq": "(800) 247-7756",
-    "email": "csmit@holmesmurphy.com",
-    "city_state": "Waukee, Iowa, United States (HQ)",
-    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/9485707568/contact-profile",
-    "pulled_from": "ZoomInfo",
-    "notes": "Search: ZoomInfo Advanced Search, company = Holmes Murphy & Associates, job title keywords 'Salesforce' + 'Information Technology' -> 14 contacts. Chosen 3 are the senior IT leaders most likely to own/decide a Salesforce Administrator hire. Other relevant names seen (not opened): Christopher Huebner (Senior Salesforce Administrator), Kevin Cutsforth (Salesforce Administrator II), Darien Wadle (LI Salesforce Administrator), Juan Hoyos (Salesforce Administrator), Darci Janssen (Program Manager, Information Technology), Alissa Mangae (Manager, Information Technology), Jessica E. Donahue (IT Technical Delivery Coordinator). No Export used (14 export credits remain). All values read from ZoomInfo screen; nothing inferred except noted truncated email. Original tab had crashed (Aw Snap, error code 9) and was recovered by Reload."
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Springfield, MO",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Snow Companies",
+    "domain": "",
+    "name": "Charlie Hildebrandt",
+    "title": "Assistant VP, Salesforce Solutions",
+    "department": "Salesforce / CRM",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Williamsburg, VA",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Snow Companies",
+    "domain": "",
+    "name": "Nina Midani",
+    "title": "Director, Salesforce Solutions",
+    "department": "Salesforce / CRM",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Williamsburg, VA",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "OneTrust",
+    "domain": "",
+    "name": "Ashley Jones",
+    "title": "Senior Manager, Business Systems",
+    "department": "Business Systems",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Atlanta, GA (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Prime Capital Financial",
+    "domain": "",
+    "name": "Adam Billings",
+    "title": "Director, Operations",
+    "department": "Operations / Leadership",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Overland Park, KS (On-site)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Industrial Electric Mfg. (IEM)",
+    "domain": "",
+    "name": "David Bowman",
+    "title": "Manager, IEM Business Systems",
+    "department": "Business Systems",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Austin, TX (On-site)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Industrial Electric Mfg. (IEM)",
+    "domain": "",
+    "name": "Chris Selkirk",
+    "title": "Manager, Information Technology",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Austin, TX (On-site)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Applied Systems",
+    "domain": "",
+    "name": "Thanh Ngo",
+    "title": "Manager, Salesforce Development Team",
+    "department": "Salesforce / CRM",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Applied Systems",
+    "domain": "",
+    "name": "Cameron Macrae",
+    "title": "Vice President, Revenue Operations Strategy",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Applied Systems",
+    "domain": "",
+    "name": "Jake Martinez",
+    "title": "Manager, Revenue Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
   },
   {
     "company": "Applied Systems",
@@ -17642,7 +17778,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Chicago, IL",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1463214300/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "ZoomInfo lists HQ as Chicago IL (not University Park IL). Filtered contact search: companyIds=4918287 with job titles Salesforce / Information Technology / Business Systems = 26 contacts; no CIO/VP IT or Talent Acquisition IT titles surfaced (CTO Keith Olson exists at C-level). Chose the 3 manager-level Salesforce/IT owners most likely to decide or manage an Associate Salesforce Administrator hire. No Export used (credits preserved). Direct-dial fields empty where ZoomInfo showed none; no phones invented. Robert Michaels has no business email in ZoomInfo."
+    "notes": "(September 2026 pull, phones included) ZoomInfo lists HQ as Chicago IL (not University Park IL). Filtered contact search: companyIds=4918287 with job titles Salesforce / Information Technology / Business Systems = 26 contacts; no CIO/VP IT or Talent Acquisition IT titles surfaced (CTO Keith Olson exists at C-level). Chose the 3 manager-level Salesforce/IT owners most likely to decide or manage an Associate Salesforce Administrator hire. No Export used (credits preserved). Direct-dial fields empty where ZoomInfo showed none; no phones invented. Robert Michaels has no business email in ZoomInfo."
   },
   {
     "company": "Applied Systems",
@@ -17657,7 +17793,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Montreal, Quebec, Canada",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/3103238612/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "ZoomInfo lists HQ as Chicago IL (not University Park IL). Filtered contact search: companyIds=4918287 with job titles Salesforce / Information Technology / Business Systems = 26 contacts; no CIO/VP IT or Talent Acquisition IT titles surfaced (CTO Keith Olson exists at C-level). Chose the 3 manager-level Salesforce/IT owners most likely to decide or manage an Associate Salesforce Administrator hire. No Export used (credits preserved). Direct-dial fields empty where ZoomInfo showed none; no phones invented. Robert Michaels has no business email in ZoomInfo."
+    "notes": "(September 2026 pull, phones included) ZoomInfo lists HQ as Chicago IL (not University Park IL). Filtered contact search: companyIds=4918287 with job titles Salesforce / Information Technology / Business Systems = 26 contacts; no CIO/VP IT or Talent Acquisition IT titles surfaced (CTO Keith Olson exists at C-level). Chose the 3 manager-level Salesforce/IT owners most likely to decide or manage an Associate Salesforce Administrator hire. No Export used (credits preserved). Direct-dial fields empty where ZoomInfo showed none; no phones invented. Robert Michaels has no business email in ZoomInfo."
   },
   {
     "company": "Applied Systems",
@@ -17672,52 +17808,772 @@ const STAFFING_CONTACTS = [
     "city_state": "Chicago, IL",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/8484973122/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "ZoomInfo lists HQ as Chicago IL (not University Park IL). Filtered contact search: companyIds=4918287 with job titles Salesforce / Information Technology / Business Systems = 26 contacts; no CIO/VP IT or Talent Acquisition IT titles surfaced (CTO Keith Olson exists at C-level). Chose the 3 manager-level Salesforce/IT owners most likely to decide or manage an Associate Salesforce Administrator hire. No Export used (credits preserved). Direct-dial fields empty where ZoomInfo showed none; no phones invented. Robert Michaels has no business email in ZoomInfo."
+    "notes": "(September 2026 pull, phones included) ZoomInfo lists HQ as Chicago IL (not University Park IL). Filtered contact search: companyIds=4918287 with job titles Salesforce / Information Technology / Business Systems = 26 contacts; no CIO/VP IT or Talent Acquisition IT titles surfaced (CTO Keith Olson exists at C-level). Chose the 3 manager-level Salesforce/IT owners most likely to decide or manage an Associate Salesforce Administrator hire. No Export used (credits preserved). Direct-dial fields empty where ZoomInfo showed none; no phones invented. Robert Michaels has no business email in ZoomInfo."
   },
   {
-    "company": "The Hanover Insurance Group",
-    "domain": "hanover.com",
-    "name": "Thomas K. Faxon",
-    "title": "Director, Salesforce.com CRM",
-    "department": "IT / Salesforce CRM",
-    "phone_direct": "(508) 855-2502",
-    "phone_mobile": "",
-    "phone_hq": "(508) 855-1000",
-    "email": "tfaxon@hanover.com",
-    "city_state": "Worcester, MA",
-    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/9237032137/contact-profile",
-    "pulled_from": "ZoomInfo",
-    "notes": "Filtered contact search: companyIds=92016125, job titles Salesforce + Information Technology, management level C/VP/Director = 24 contacts. Only Salesforce-titled contacts company-wide were Thomas K. Faxon and Ricardo Gonzalez del Valle. Selected the Salesforce CRM owner (Faxon), the CIO (Willard T. Lee), and a Director of IT (John Brady) as the best trio for a Salesforce.com Administrator hire. No Export used; all phones/emails read directly from ZoomInfo profiles, none invented; empty strings where ZoomInfo showed no value."
-  },
-  {
-    "company": "The Hanover Insurance Group",
-    "domain": "hanover.com",
-    "name": "Willard T. Lee",
-    "title": "Executive Vice President & Chief Information & Innovation Officer",
-    "department": "Information Technology (C-level)",
+    "company": "Salesloft",
+    "domain": "",
+    "name": "Scott Nehnevajsa",
+    "title": "Senior Director, Business Systems",
+    "department": "Business Systems",
     "phone_direct": "",
-    "phone_mobile": "(774) 535-5412",
-    "phone_hq": "(508) 855-1000",
-    "email": "wlee@hanover.com",
-    "city_state": "Worcester, MA",
-    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1784819305/contact-profile",
-    "pulled_from": "ZoomInfo",
-    "notes": "Filtered contact search: companyIds=92016125, job titles Salesforce + Information Technology, management level C/VP/Director = 24 contacts. Only Salesforce-titled contacts company-wide were Thomas K. Faxon and Ricardo Gonzalez del Valle. Selected the Salesforce CRM owner (Faxon), the CIO (Willard T. Lee), and a Director of IT (John Brady) as the best trio for a Salesforce.com Administrator hire. No Export used; all phones/emails read directly from ZoomInfo profiles, none invented; empty strings where ZoomInfo showed no value."
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
   },
   {
-    "company": "The Hanover Insurance Group",
-    "domain": "hanover.com",
-    "name": "John Brady",
+    "company": "Salesloft",
+    "domain": "",
+    "name": "Shannon Clark",
+    "title": "Director, Business Systems",
+    "department": "Business Systems",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Salas O'Brien",
+    "domain": "",
+    "name": "Scott Stegh",
+    "title": "Manager, Information Technology",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Salas O'Brien",
+    "domain": "salasobrien.com",
+    "name": "Danny Vogt",
+    "title": "Chief Information Officer",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "(949) 524-0630",
+    "phone_hq": "(949) 753-1553",
+    "email": "",
+    "city_state": "Laguna Beach, California",
+    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/6123054747/contact-profile",
+    "pulled_from": "ZoomInfo",
+    "notes": "(September 2026 pull, phones included) CIO at parent Salas O'Brien (Haag unit has no IT leadership in ZoomInfo). No email on file."
+  },
+  {
+    "company": "Salas O'Brien",
+    "domain": "salasobrien.com",
+    "name": "Joseph Howard House",
+    "title": "Director, Enterprise Applications & Integrations",
+    "department": "Information Technology",
+    "phone_direct": "(513) 618-4765",
+    "phone_mobile": "(513) 913-6218",
+    "phone_hq": "(949) 753-1553",
+    "email": "joe.house@salasobrien.com",
+    "city_state": "Cincinnati, Ohio",
+    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2094602508/contact-profile",
+    "pulled_from": "ZoomInfo",
+    "notes": "(September 2026 pull, phones included) Director, Enterprise Applications & Integrations — closest Salesforce/apps owner."
+  },
+  {
+    "company": "Salas O'Brien",
+    "domain": "salasobrien.com",
+    "name": "William P. Proffitt",
+    "title": "Manager, Information Technology Services",
+    "department": "Information Technology",
+    "phone_direct": "(804) 377-7685",
+    "phone_mobile": "(804) 277-5155",
+    "phone_hq": "(949) 753-1553",
+    "email": "wproffitt@salasobrien.com",
+    "city_state": "Mechanicsville, Virginia",
+    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1927818330/contact-profile",
+    "pulled_from": "ZoomInfo",
+    "notes": "(September 2026 pull, phones included) Manager, IT Services."
+  },
+  {
+    "company": "PROCEPT BioRobotics",
+    "domain": "",
+    "name": "Haitham Hasan",
+    "title": "Senior Manager, Sales Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "San Jose, CA (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "PROCEPT BioRobotics",
+    "domain": "",
+    "name": "Lindsey Fujita",
+    "title": "Vice President, Commercial Strategy & Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "San Jose, CA (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Jubilant Pharma Limited",
+    "domain": "",
+    "name": "Sidhartha Rao",
+    "title": "Head of Digital, Information Technology (North America)",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Spokane, WA",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "FireMon",
+    "domain": "",
+    "name": "Joey Saucedo",
+    "title": "Chief of Staff GTM & Vice President, RevOps",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "FireMon",
+    "domain": "",
+    "name": "Charles Danley",
+    "title": "Vice President, Information Technology & Security",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Roku",
+    "domain": "",
+    "name": "Christopher Fiala",
+    "title": "Senior Manager, CRM Operations",
+    "department": "Salesforce / CRM",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "San Jose, CA (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Roku",
+    "domain": "",
+    "name": "David Kha",
+    "title": "Senior Manager, CRM Operations",
+    "department": "Salesforce / CRM",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "San Jose, CA (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Delinea",
+    "domain": "",
+    "name": "David Twamley",
+    "title": "Senior Director, Business Systems",
+    "department": "Business Systems",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Delinea",
+    "domain": "",
+    "name": "Jon Rye",
+    "title": "Senior VP, Go-To-Market Strategy & Revenue Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Delinea",
+    "domain": "",
+    "name": "Brianna Schenk",
+    "title": "Senior Director, Sales Operations (Americas)",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "iMentor",
+    "domain": "",
+    "name": "Nagendra Dattatreya",
+    "title": "Chief Product & Technology Officer",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "New York, NY (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "iMentor",
+    "domain": "",
+    "name": "Vasania Thomas",
     "title": "Director, Information Technology",
     "department": "Information Technology",
-    "phone_direct": "(508) 855-2644",
-    "phone_mobile": "(508) 736-5292",
-    "phone_hq": "(508) 855-1000",
-    "email": "jbrady@hanover.com",
-    "city_state": "Worcester, MA",
-    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/8569946634/contact-profile",
-    "pulled_from": "ZoomInfo",
-    "notes": "Filtered contact search: companyIds=92016125, job titles Salesforce + Information Technology, management level C/VP/Director = 24 contacts. Only Salesforce-titled contacts company-wide were Thomas K. Faxon and Ricardo Gonzalez del Valle. Selected the Salesforce CRM owner (Faxon), the CIO (Willard T. Lee), and a Director of IT (John Brady) as the best trio for a Salesforce.com Administrator hire. No Export used; all phones/emails read directly from ZoomInfo profiles, none invented; empty strings where ZoomInfo showed no value."
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "New York, NY (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Wolverine Worldwide",
+    "domain": "",
+    "name": "John Wright",
+    "title": "Manager, eCommerce Integration",
+    "department": "Operations / Leadership",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "WillScot",
+    "domain": "",
+    "name": "Brady Horne",
+    "title": "Salesforce CRM Manager",
+    "department": "Salesforce / CRM",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Scottsdale, AZ",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Waterford.org",
+    "domain": "",
+    "name": "Scott Wood",
+    "title": "Interim Chief Technology Officer",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Utah, United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Waterford.org",
+    "domain": "",
+    "name": "Al Sene",
+    "title": "Chief Technology Officer",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Utah, United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Waterford.org",
+    "domain": "",
+    "name": "Michael Hudson",
+    "title": "Vice President, Information Technology & Security",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Utah, United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "WSFS Bank",
+    "domain": "",
+    "name": "Sravanthi Vemuri",
+    "title": "Vice President, Salesforce Delivery Transformation",
+    "department": "Salesforce / CRM",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Philadelphia, PA",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Vibe.co",
+    "domain": "",
+    "name": "Sarah Doyal",
+    "title": "Director, GTM Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "New York, NY (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Verista",
+    "domain": "",
+    "name": "Keith Aurin",
+    "title": "Director, Enterprise Systems, Information Technology",
+    "department": "Business Systems",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Fishers, IN (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Success Academy Charter Schools",
+    "domain": "",
+    "name": "Saroj Adhikari",
+    "title": "Director, Data, Automation & Cloud Infrastructure",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "New York, NY",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Prospect Capital Management",
+    "domain": "",
+    "name": "Mike Cosentino",
+    "title": "Vice President, Technology",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "New York City Metropolitan Area (On-site)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "PowerGrid Services",
+    "domain": "",
+    "name": "Bradley Manning",
+    "title": "Chief Information Officer",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "PowerGrid Services",
+    "domain": "",
+    "name": "Roy Lum",
+    "title": "Director, Information Technology",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Mizuho OSI",
+    "domain": "",
+    "name": "Marjan Arjmand",
+    "title": "Applications Senior Manager, Information Technology",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Union City, CA",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Mizuho OSI",
+    "domain": "",
+    "name": "Tom Hines",
+    "title": "Director, IT Operations & Infrastructure",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Union City, CA",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Lightspeed Systems",
+    "domain": "",
+    "name": "Luke Shearin",
+    "title": "Manager, Revenue Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Austin, TX (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Lightspeed DMS",
+    "domain": "",
+    "name": "Elizabeth Barton",
+    "title": "Vice President, Revenue Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "South Jordan, UT (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Imprivata",
+    "domain": "",
+    "name": "Lori Giguere",
+    "title": "Senior Director, Revenue Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Waltham, MA (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Hayward Holdings, Inc.",
+    "domain": "",
+    "name": "Sarah Murolo",
+    "title": "Senior Manager, Sales Operations & Inside Sales",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "North Kingstown, RI",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "GPRS",
+    "domain": "",
+    "name": "Chris Polley",
+    "title": "Chief Information Officer",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Winter Park, FL (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "GPRS",
+    "domain": "",
+    "name": "Amanda Byrne",
+    "title": "Director, Commercial Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Winter Park, FL (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "FreightWise",
+    "domain": "",
+    "name": "Christopher Haarmeyer",
+    "title": "Chief Technology Officer",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Nashville, TN (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "FreightWise",
+    "domain": "",
+    "name": "Zak Wolfinger",
+    "title": "Manager, Information Technology",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Nashville, TN (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "CoreWeave",
+    "domain": "",
+    "name": "Jordy Brazier",
+    "title": "Global VP, Revenue Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Dallas, TX (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "CoreWeave",
+    "domain": "",
+    "name": "Han Mahle",
+    "title": "Senior Manager, Revenue Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Dallas, TX (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "CoreWeave",
+    "domain": "",
+    "name": "Gurcharan Singh",
+    "title": "Manager, Business Systems Support",
+    "department": "Business Systems",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Dallas, TX (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Charlie Health",
+    "domain": "",
+    "name": "Victor Santacruz",
+    "title": "Director, Engineering Information Technology",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "New York, NY (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Axios",
+    "domain": "",
+    "name": "Richard Trusz",
+    "title": "Senior Director, Revenue Strategy & Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Axios",
+    "domain": "",
+    "name": "Dan Cox",
+    "title": "Chief Technology Officer",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "4As",
+    "domain": "",
+    "name": "Jeremy Lockhorn",
+    "title": "Senior VP, Innovative Technology",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "New York, United States",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "4As",
+    "domain": "",
+    "name": "Mohamed Dagdag",
+    "title": "Director, Information Technology, Infrastructure & Support",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "New York, United States",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Trader Interactive",
+    "domain": "",
+    "name": "Leah Reynolds",
+    "title": "Manager, Salesforce Platform",
+    "department": "Salesforce / CRM",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Virginia Beach, VA (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Trader Interactive",
+    "domain": "",
+    "name": "Kali Berry",
+    "title": "Vice President, Revenue Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Virginia Beach, VA (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Trader Interactive",
+    "domain": "",
+    "name": "Christopher Uggen",
+    "title": "Senior Director, Enterprise Business Systems",
+    "department": "Business Systems",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Virginia Beach, VA (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
   },
   {
     "company": "Trader Interactive",
@@ -17732,7 +18588,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Mansfield, Texas (remote); company HQ Norfolk, VA",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1609413412/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Contact search: company=Trader Interactive (ZI id 407578510), job titles information technology OR salesforce OR business systems OR talent acquisition -> 7 results. Others seen: Brandon S. McLeod (IT Support Specialist), Carisa Kanehailua (Junior Salesforce Administrator - the incumbent role), Clint Hamm (Senior Salesforce Developer), Ijaz Ahmad (IT-Consultant). No Export used (14 credits left). No phones invented; blanks = not shown in ZoomInfo. Uggen profile shows a 'Notice Provided Date: January 17, 2024' flag - verify he is still with the company."
+    "notes": "(September 2026 pull, phones included) Contact search: company=Trader Interactive (ZI id 407578510), job titles information technology OR salesforce OR business systems OR talent acquisition -> 7 results. Others seen: Brandon S. McLeod (IT Support Specialist), Carisa Kanehailua (Junior Salesforce Administrator - the incumbent role), Clint Hamm (Senior Salesforce Developer), Ijaz Ahmad (IT-Consultant). No Export used (14 credits left). No phones invented; blanks = not shown in ZoomInfo. Uggen profile shows a 'Notice Provided Date: January 17, 2024' flag - verify he is still with the company."
   },
   {
     "company": "Trader Interactive",
@@ -17747,7 +18603,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Hampton Roads (Norfolk), Virginia",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/-1971535392/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Contact search: company=Trader Interactive (ZI id 407578510), job titles information technology OR salesforce OR business systems OR talent acquisition -> 7 results. Others seen: Brandon S. McLeod (IT Support Specialist), Carisa Kanehailua (Junior Salesforce Administrator - the incumbent role), Clint Hamm (Senior Salesforce Developer), Ijaz Ahmad (IT-Consultant). No Export used (14 credits left). No phones invented; blanks = not shown in ZoomInfo. Uggen profile shows a 'Notice Provided Date: January 17, 2024' flag - verify he is still with the company."
+    "notes": "(September 2026 pull, phones included) Contact search: company=Trader Interactive (ZI id 407578510), job titles information technology OR salesforce OR business systems OR talent acquisition -> 7 results. Others seen: Brandon S. McLeod (IT Support Specialist), Carisa Kanehailua (Junior Salesforce Administrator - the incumbent role), Clint Hamm (Senior Salesforce Developer), Ijaz Ahmad (IT-Consultant). No Export used (14 credits left). No phones invented; blanks = not shown in ZoomInfo. Uggen profile shows a 'Notice Provided Date: January 17, 2024' flag - verify he is still with the company."
   },
   {
     "company": "Trader Interactive",
@@ -17762,10 +18618,580 @@ const STAFFING_CONTACTS = [
     "city_state": "Hampton Roads (Norfolk), Virginia",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/8570650066/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Contact search: company=Trader Interactive (ZI id 407578510), job titles information technology OR salesforce OR business systems OR talent acquisition -> 7 results. Others seen: Brandon S. McLeod (IT Support Specialist), Carisa Kanehailua (Junior Salesforce Administrator - the incumbent role), Clint Hamm (Senior Salesforce Developer), Ijaz Ahmad (IT-Consultant). No Export used (14 credits left). No phones invented; blanks = not shown in ZoomInfo. Uggen profile shows a 'Notice Provided Date: January 17, 2024' flag - verify he is still with the company."
+    "notes": "(September 2026 pull, phones included) Contact search: company=Trader Interactive (ZI id 407578510), job titles information technology OR salesforce OR business systems OR talent acquisition -> 7 results. Others seen: Brandon S. McLeod (IT Support Specialist), Carisa Kanehailua (Junior Salesforce Administrator - the incumbent role), Clint Hamm (Senior Salesforce Developer), Ijaz Ahmad (IT-Consultant). No Export used (14 credits left). No phones invented; blanks = not shown in ZoomInfo. Uggen profile shows a 'Notice Provided Date: January 17, 2024' flag - verify he is still with the company."
   },
   {
-    "company": "FCL Builders",
+    "company": "Pancreatic Cancer Action Network",
+    "domain": "",
+    "name": "Melissa Van Kannel",
+    "title": "Vice President, Enterprise Systems & Data Analytics",
+    "department": "Business Systems",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "El Segundo, CA (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Pancreatic Cancer Action Network",
+    "domain": "",
+    "name": "Edwina Mossett",
+    "title": "Chief People, Technology & Culture Officer",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "El Segundo, CA (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Origami Risk",
+    "domain": "",
+    "name": "Amanda Prokaski",
+    "title": "Vice President, Revenue Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Origami Risk",
+    "domain": "",
+    "name": "Sunita Patil",
+    "title": "Director, Revenue Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Numerator",
+    "domain": "",
+    "name": "David Wasacz",
+    "title": "Senior Manager, Sales Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Chicago, IL",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Nanosonics",
+    "domain": "",
+    "name": "Jonathan Brumfield",
+    "title": "Director, Sales Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Nanosonics",
+    "domain": "",
+    "name": "Aneila Mukhi",
+    "title": "IT Portfolio Manager",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Marcus & Millichap",
+    "domain": "",
+    "name": "Erin Hudson",
+    "title": "Manager, Salesforce Platform",
+    "department": "Salesforce / CRM",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Oak Brook, IL (On-site)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Liaison International",
+    "domain": "",
+    "name": "Elie Harika",
+    "title": "Director, Information Security, Information Technology",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Boston, MA (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "LEARFIELD",
+    "domain": "",
+    "name": "Katie Beltran",
+    "title": "Director, Revenue Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Irvine, CA",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "LEARFIELD",
+    "domain": "",
+    "name": "Jeff Gosey",
+    "title": "Senior VP, Revenue Strategy & Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Irvine, CA",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Inspirato",
+    "domain": "",
+    "name": "Scott Bunce",
+    "title": "Vice President, Sales Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Denver, CO",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "GPS Insight",
+    "domain": "",
+    "name": "Erin Fitzgerald",
+    "title": "Vice President, Revenue Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Scottsdale, AZ (On-site)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Dayco",
+    "domain": "",
+    "name": "Jayne Scranton",
+    "title": "Vice President, Information Technology",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Birmingham, MI (On-site)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "BeneCard PBF",
+    "domain": "",
+    "name": "Sue Emerick",
+    "title": "Manager, Information Technology Support",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Bonita Springs, FL (On-site)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "BeneCard PBF",
+    "domain": "",
+    "name": "Quiana Perciavalle",
+    "title": "Vice President, Operations",
+    "department": "Operations / Leadership",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Bonita Springs, FL (On-site)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "B.A.S.S., LLC",
+    "domain": "",
+    "name": "Laura Rush",
+    "title": "Director, Sales Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Birmingham, AL (On-site)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "B.A.S.S., LLC",
+    "domain": "",
+    "name": "Chad Manering",
+    "title": "Manager, Digital Technology",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Birmingham, AL (On-site)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "AssetMark",
+    "domain": "",
+    "name": "Javan Lewis",
+    "title": "Salesforce Director, Technical Product Management",
+    "department": "Salesforce / CRM",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Charlotte, NC (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "AssetMark",
+    "domain": "",
+    "name": "Jeremy Trudell",
+    "title": "Senior Manager, Sales Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Charlotte, NC (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Echodyne",
+    "domain": "",
+    "name": "Tim Borland",
+    "title": "Director, Information Technology",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Kirkland, WA (On-site)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Echodyne",
+    "domain": "",
+    "name": "Sandy Ho",
+    "title": "Director, Sales Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Kirkland, WA (On-site)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Clear Channel Outdoor",
+    "domain": "",
+    "name": "Devon Pychinka",
+    "title": "Senior VP, Sales & Ad Operations",
+    "department": "Operations / Leadership",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "San Antonio, TX",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Catalyst Corporate Federal Credit Union",
+    "domain": "",
+    "name": "Pam Thompson",
+    "title": "Manager, Information Technology Operations",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Plano, TX",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Accel Entertainment",
+    "domain": "",
+    "name": "Susan Harris",
+    "title": "Senior Manager, Salesforce Platform",
+    "department": "Salesforce / CRM",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Greater Chicago Area",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Accel Entertainment",
+    "domain": "",
+    "name": "Jennifer Shaughnessy",
+    "title": "Vice President, Sales Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Greater Chicago Area",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Accel Entertainment",
+    "domain": "",
+    "name": "Daniel Kelliher",
+    "title": "Vice President, Revenue Strategy & Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Greater Chicago Area",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Ebara Elliott Energy",
+    "domain": "",
+    "name": "Lakin Swinston",
+    "title": "Manager, CRM & Customer Management Systems",
+    "department": "Salesforce / CRM",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Ebara Elliott Energy",
+    "domain": "",
+    "name": "Alexandra Zemba",
+    "title": "Senior Manager, IT Business Relationship",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Cristo Rey Network",
+    "domain": "",
+    "name": "Michael Temblador",
+    "title": "Director, Data, Technology & Salesforce",
+    "department": "Salesforce / CRM",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Chicago, IL (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Cristo Rey Network",
+    "domain": "",
+    "name": "Joshua Mentzer",
+    "title": "Associate Director, Salesforce Administration",
+    "department": "Salesforce / CRM",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Chicago, IL (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Cristo Rey Network",
+    "domain": "",
+    "name": "Sam Herrmann",
+    "title": "Manager, Salesforce",
+    "department": "Salesforce / CRM",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Chicago, IL (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "NinjaTrader",
+    "domain": "",
+    "name": "Stefan Cudjoe",
+    "title": "Manager, Salesforce Operations",
+    "department": "Salesforce / CRM",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Chicago, IL (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "NinjaTrader",
+    "domain": "",
+    "name": "Joshua Hamilton",
+    "title": "Director, Revenue Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Chicago, IL (Hybrid)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Inclusively",
+    "domain": "",
+    "name": "Sarah Bernard",
+    "title": "Co-founder & Chief Operating Officer",
+    "department": "Operations / Leadership",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "United States (Remote)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "First Fidelity Bank",
+    "domain": "",
+    "name": "Kevin Callahan",
+    "title": "Vice President, Director of Information Technology",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Scottsdale, AZ",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "FCL Builders, LLC",
+    "domain": "",
+    "name": "Eric Groth",
+    "title": "Vice President, Information Technology",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Itasca, IL",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "FCL Builders, LLC",
+    "domain": "",
+    "name": "Michelle Koclanis",
+    "title": "Vice President, Marketing",
+    "department": "Fundraising / Marketing",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Itasca, IL",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "FCL Builders, LLC",
     "domain": "fclbuilders.com",
     "name": "Denise Lease",
     "title": "Senior Manager, Marketing",
@@ -17777,10 +19203,10 @@ const STAFFING_CONTACTS = [
     "city_state": "Chicago area (Itasca), Illinois",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1321707305/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Contact search: company=FCL Builders (ZI id 19629626), job titles information technology OR salesforce OR business systems OR marketing OR talent acquisition -> only 4 results; no CIO/VP IT/Director of IT/Salesforce titles exist in ZoomInfo for this company. 4th result was Cayla Dodaro (Marketing Coordinator, ZI id 15543047005). Denise Lease (Sr Manager, Marketing) is the most likely hiring decision-maker for a Salesforce & Marketing Administrator, with Raymond Azzolin (Talent Acquisition) as the recruiting owner. Also noted on company profile: HR leader Lisa H. Pinion (CHRO) and CFO Gary J. Finigan if an exec sponsor is needed. No Export used (14 credits left). No phones invented; blanks = not shown."
+    "notes": "(September 2026 pull, phones included) Contact search: company=FCL Builders (ZI id 19629626), job titles information technology OR salesforce OR business systems OR marketing OR talent acquisition -> only 4 results; no CIO/VP IT/Director of IT/Salesforce titles exist in ZoomInfo for this company. 4th result was Cayla Dodaro (Marketing Coordinator, ZI id 15543047005). Denise Lease (Sr Manager, Marketing) is the most likely hiring decision-maker for a Salesforce & Marketing Administrator, with Raymond Azzolin (Talent Acquisition) as the recruiting owner. Also noted on company profile: HR leader Lisa H. Pinion (CHRO) and CFO Gary J. Finigan if an exec sponsor is needed. No Export used (14 credits left). No phones invented; blanks = not shown."
   },
   {
-    "company": "FCL Builders",
+    "company": "FCL Builders, LLC",
     "domain": "fclbuilders.com",
     "name": "Raymond Azzolin",
     "title": "Manager, Talent Acquisition",
@@ -17792,10 +19218,10 @@ const STAFFING_CONTACTS = [
     "city_state": "Chicago area (Itasca), Illinois",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2376325187/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Contact search: company=FCL Builders (ZI id 19629626), job titles information technology OR salesforce OR business systems OR marketing OR talent acquisition -> only 4 results; no CIO/VP IT/Director of IT/Salesforce titles exist in ZoomInfo for this company. 4th result was Cayla Dodaro (Marketing Coordinator, ZI id 15543047005). Denise Lease (Sr Manager, Marketing) is the most likely hiring decision-maker for a Salesforce & Marketing Administrator, with Raymond Azzolin (Talent Acquisition) as the recruiting owner. Also noted on company profile: HR leader Lisa H. Pinion (CHRO) and CFO Gary J. Finigan if an exec sponsor is needed. No Export used (14 credits left). No phones invented; blanks = not shown."
+    "notes": "(September 2026 pull, phones included) Contact search: company=FCL Builders (ZI id 19629626), job titles information technology OR salesforce OR business systems OR marketing OR talent acquisition -> only 4 results; no CIO/VP IT/Director of IT/Salesforce titles exist in ZoomInfo for this company. 4th result was Cayla Dodaro (Marketing Coordinator, ZI id 15543047005). Denise Lease (Sr Manager, Marketing) is the most likely hiring decision-maker for a Salesforce & Marketing Administrator, with Raymond Azzolin (Talent Acquisition) as the recruiting owner. Also noted on company profile: HR leader Lisa H. Pinion (CHRO) and CFO Gary J. Finigan if an exec sponsor is needed. No Export used (14 credits left). No phones invented; blanks = not shown."
   },
   {
-    "company": "FCL Builders",
+    "company": "FCL Builders, LLC",
     "domain": "fclbuilders.com",
     "name": "Kali Callahan",
     "title": "Business Development & Marketing Specialist",
@@ -17807,7 +19233,217 @@ const STAFFING_CONTACTS = [
     "city_state": "Chicago area (Itasca), Illinois",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2542633707/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Contact search: company=FCL Builders (ZI id 19629626), job titles information technology OR salesforce OR business systems OR marketing OR talent acquisition -> only 4 results; no CIO/VP IT/Director of IT/Salesforce titles exist in ZoomInfo for this company. 4th result was Cayla Dodaro (Marketing Coordinator, ZI id 15543047005). Denise Lease (Sr Manager, Marketing) is the most likely hiring decision-maker for a Salesforce & Marketing Administrator, with Raymond Azzolin (Talent Acquisition) as the recruiting owner. Also noted on company profile: HR leader Lisa H. Pinion (CHRO) and CFO Gary J. Finigan if an exec sponsor is needed. No Export used (14 credits left). No phones invented; blanks = not shown."
+    "notes": "(September 2026 pull, phones included) Contact search: company=FCL Builders (ZI id 19629626), job titles information technology OR salesforce OR business systems OR marketing OR talent acquisition -> only 4 results; no CIO/VP IT/Director of IT/Salesforce titles exist in ZoomInfo for this company. 4th result was Cayla Dodaro (Marketing Coordinator, ZI id 15543047005). Denise Lease (Sr Manager, Marketing) is the most likely hiring decision-maker for a Salesforce & Marketing Administrator, with Raymond Azzolin (Talent Acquisition) as the recruiting owner. Also noted on company profile: HR leader Lisa H. Pinion (CHRO) and CFO Gary J. Finigan if an exec sponsor is needed. No Export used (14 credits left). No phones invented; blanks = not shown."
+  },
+  {
+    "company": "Dynasty Financial Partners",
+    "domain": "",
+    "name": "Leslie Dentinger",
+    "title": "Chief Technology Officer",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "St. Petersburg, FL",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Dynasty Financial Partners",
+    "domain": "",
+    "name": "Zong Chen",
+    "title": "Senior VP, Information Technology",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "St. Petersburg, FL",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Blackhawk Network",
+    "domain": "",
+    "name": "Amanda Regenold",
+    "title": "Senior Manager, Business Systems",
+    "department": "Business Systems",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Coppell, TX",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Blackhawk Network",
+    "domain": "",
+    "name": "Manuel Sifuentes",
+    "title": "Global Director, Strategic Business Analytics, Revenue Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Coppell, TX",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Blackhawk Network",
+    "domain": "",
+    "name": "Jennifer Lombardo",
+    "title": "Manager, Sales Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Coppell, TX",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "BioWave Corporation",
+    "domain": "",
+    "name": "Erin Duffy",
+    "title": "Manager, Sales Operations & Team Development",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Westport, CT (On-site)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "BioWave Corporation",
+    "domain": "",
+    "name": "Eva Safier",
+    "title": "Manager, Sales Operations",
+    "department": "Revenue / Sales Operations",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Westport, CT (On-site)",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Big Ass Fans",
+    "domain": "",
+    "name": "Jeffery Tanner",
+    "title": "Vice President, Information Technology",
+    "department": "Information Technology",
+    "phone_direct": "",
+    "phone_mobile": "",
+    "phone_hq": "",
+    "email": "",
+    "city_state": "Lexington, KY",
+    "zoominfo_url": "",
+    "pulled_from": "ZoomInfo (free search)",
+    "notes": "Pulled 2026-12-02 from ZoomInfo company contact search: the IT, Salesforce/CRM or revenue-operations leaders most likely to own a Salesforce admin hire at this company. Names and titles only — phones and emails were not pulled because ZoomInfo charges a credit per contact for them."
+  },
+  {
+    "company": "Holmes Murphy & Associates",
+    "domain": "holmesmurphy.com",
+    "name": "Jodi Sturgeon",
+    "title": "Assistant VP, Information Technology & Data, PC",
+    "department": "Information Technology",
+    "phone_direct": "(515) 223-6917",
+    "phone_mobile": "(515) 381-7414",
+    "phone_hq": "(800) 247-7756",
+    "email": "jsturgeon@holmesmurphy.co… (truncated in ZoomInfo UI; domain shown as holmesmurphy.com)",
+    "city_state": "Texas, United States (local); HQ Waukee, Iowa",
+    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/3039490923/contact-profile",
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Search: ZoomInfo Advanced Search, company = Holmes Murphy & Associates, job title keywords 'Salesforce' + 'Information Technology' -> 14 contacts. Chosen 3 are the senior IT leaders most likely to own/decide a Salesforce Administrator hire. Other relevant names seen (not opened): Christopher Huebner (Senior Salesforce Administrator), Kevin Cutsforth (Salesforce Administrator II), Darien Wadle (LI Salesforce Administrator), Juan Hoyos (Salesforce Administrator), Darci Janssen (Program Manager, Information Technology), Alissa Mangae (Manager, Information Technology), Jessica E. Donahue (IT Technical Delivery Coordinator). No Export used (14 export credits remain). All values read from ZoomInfo screen; nothing inferred except noted truncated email. Original tab had crashed (Aw Snap, error code 9) and was recovered by Reload."
+  },
+  {
+    "company": "Holmes Murphy & Associates",
+    "domain": "holmesmurphy.com",
+    "name": "Jody Schippers",
+    "title": "Director, Information Technology Delivery Management",
+    "department": "Information Technology",
+    "phone_direct": "(515) 974-4654",
+    "phone_mobile": "",
+    "phone_hq": "(800) 247-7756",
+    "email": "schippers@holmesmurphy.com",
+    "city_state": "Waukee, Iowa, United States (HQ)",
+    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/17340504583/contact-profile",
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Search: ZoomInfo Advanced Search, company = Holmes Murphy & Associates, job title keywords 'Salesforce' + 'Information Technology' -> 14 contacts. Chosen 3 are the senior IT leaders most likely to own/decide a Salesforce Administrator hire. Other relevant names seen (not opened): Christopher Huebner (Senior Salesforce Administrator), Kevin Cutsforth (Salesforce Administrator II), Darien Wadle (LI Salesforce Administrator), Juan Hoyos (Salesforce Administrator), Darci Janssen (Program Manager, Information Technology), Alissa Mangae (Manager, Information Technology), Jessica E. Donahue (IT Technical Delivery Coordinator). No Export used (14 export credits remain). All values read from ZoomInfo screen; nothing inferred except noted truncated email. Original tab had crashed (Aw Snap, error code 9) and was recovered by Reload."
+  },
+  {
+    "company": "Holmes Murphy & Associates",
+    "domain": "holmesmurphy.com",
+    "name": "Chad M. Smit",
+    "title": "Director, Information Technology Support",
+    "department": "Information Technology",
+    "phone_direct": "(515) 381-7467",
+    "phone_mobile": "(515) 229-9475",
+    "phone_hq": "(800) 247-7756",
+    "email": "csmit@holmesmurphy.com",
+    "city_state": "Waukee, Iowa, United States (HQ)",
+    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/9485707568/contact-profile",
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Search: ZoomInfo Advanced Search, company = Holmes Murphy & Associates, job title keywords 'Salesforce' + 'Information Technology' -> 14 contacts. Chosen 3 are the senior IT leaders most likely to own/decide a Salesforce Administrator hire. Other relevant names seen (not opened): Christopher Huebner (Senior Salesforce Administrator), Kevin Cutsforth (Salesforce Administrator II), Darien Wadle (LI Salesforce Administrator), Juan Hoyos (Salesforce Administrator), Darci Janssen (Program Manager, Information Technology), Alissa Mangae (Manager, Information Technology), Jessica E. Donahue (IT Technical Delivery Coordinator). No Export used (14 export credits remain). All values read from ZoomInfo screen; nothing inferred except noted truncated email. Original tab had crashed (Aw Snap, error code 9) and was recovered by Reload."
+  },
+  {
+    "company": "The Hanover Insurance Group",
+    "domain": "hanover.com",
+    "name": "Thomas K. Faxon",
+    "title": "Director, Salesforce.com CRM",
+    "department": "IT / Salesforce CRM",
+    "phone_direct": "(508) 855-2502",
+    "phone_mobile": "",
+    "phone_hq": "(508) 855-1000",
+    "email": "tfaxon@hanover.com",
+    "city_state": "Worcester, MA",
+    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/9237032137/contact-profile",
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Filtered contact search: companyIds=92016125, job titles Salesforce + Information Technology, management level C/VP/Director = 24 contacts. Only Salesforce-titled contacts company-wide were Thomas K. Faxon and Ricardo Gonzalez del Valle. Selected the Salesforce CRM owner (Faxon), the CIO (Willard T. Lee), and a Director of IT (John Brady) as the best trio for a Salesforce.com Administrator hire. No Export used; all phones/emails read directly from ZoomInfo profiles, none invented; empty strings where ZoomInfo showed no value."
+  },
+  {
+    "company": "The Hanover Insurance Group",
+    "domain": "hanover.com",
+    "name": "Willard T. Lee",
+    "title": "Executive Vice President & Chief Information & Innovation Officer",
+    "department": "Information Technology (C-level)",
+    "phone_direct": "",
+    "phone_mobile": "(774) 535-5412",
+    "phone_hq": "(508) 855-1000",
+    "email": "wlee@hanover.com",
+    "city_state": "Worcester, MA",
+    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1784819305/contact-profile",
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Filtered contact search: companyIds=92016125, job titles Salesforce + Information Technology, management level C/VP/Director = 24 contacts. Only Salesforce-titled contacts company-wide were Thomas K. Faxon and Ricardo Gonzalez del Valle. Selected the Salesforce CRM owner (Faxon), the CIO (Willard T. Lee), and a Director of IT (John Brady) as the best trio for a Salesforce.com Administrator hire. No Export used; all phones/emails read directly from ZoomInfo profiles, none invented; empty strings where ZoomInfo showed no value."
+  },
+  {
+    "company": "The Hanover Insurance Group",
+    "domain": "hanover.com",
+    "name": "John Brady",
+    "title": "Director, Information Technology",
+    "department": "Information Technology",
+    "phone_direct": "(508) 855-2644",
+    "phone_mobile": "(508) 736-5292",
+    "phone_hq": "(508) 855-1000",
+    "email": "jbrady@hanover.com",
+    "city_state": "Worcester, MA",
+    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/8569946634/contact-profile",
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Filtered contact search: companyIds=92016125, job titles Salesforce + Information Technology, management level C/VP/Director = 24 contacts. Only Salesforce-titled contacts company-wide were Thomas K. Faxon and Ricardo Gonzalez del Valle. Selected the Salesforce CRM owner (Faxon), the CIO (Willard T. Lee), and a Director of IT (John Brady) as the best trio for a Salesforce.com Administrator hire. No Export used; all phones/emails read directly from ZoomInfo profiles, none invented; empty strings where ZoomInfo showed no value."
   },
   {
     "company": "Brooklyn Defender Services",
@@ -17822,7 +19458,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Garden City, New York",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1817369034/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Non-profit legal aid. Selected from ZoomInfo person search filtered to Brooklyn Defender Services + IT/Salesforce/Technology job titles (10 results). Licari (Dir IT) is the likely decision maker, Cage (Mgr IT Support) the manager, Barber (Sr Salesforce Admin) the incumbent/technical stakeholder. Other relevant names seen: Noel Santiago (Salesforce Administrator, nsantiago@bds.org), Peter Diller (Supervisor, Legal Technology), Victor M. Vega (Senior IT Help Desk Associate), Phylicia Williams (IT Help Desk Technician), Kelly Beaubrun (IT Support), Drake Rebman (Litigation Technology Specialist). No direct-dial numbers shown for these contacts; no export used (14 credits left)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Non-profit legal aid. Selected from ZoomInfo person search filtered to Brooklyn Defender Services + IT/Salesforce/Technology job titles (10 results). Licari (Dir IT) is the likely decision maker, Cage (Mgr IT Support) the manager, Barber (Sr Salesforce Admin) the incumbent/technical stakeholder. Other relevant names seen: Noel Santiago (Salesforce Administrator, nsantiago@bds.org), Peter Diller (Supervisor, Legal Technology), Victor M. Vega (Senior IT Help Desk Associate), Phylicia Williams (IT Help Desk Technician), Kelly Beaubrun (IT Support), Drake Rebman (Litigation Technology Specialist). No direct-dial numbers shown for these contacts; no export used (14 credits left)."
   },
   {
     "company": "Brooklyn Defender Services",
@@ -17837,7 +19473,7 @@ const STAFFING_CONTACTS = [
     "city_state": "New York, New York",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1916247957/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Non-profit legal aid. Selected from ZoomInfo person search filtered to Brooklyn Defender Services + IT/Salesforce/Technology job titles (10 results). Licari (Dir IT) is the likely decision maker, Cage (Mgr IT Support) the manager, Barber (Sr Salesforce Admin) the incumbent/technical stakeholder. Other relevant names seen: Noel Santiago (Salesforce Administrator, nsantiago@bds.org), Peter Diller (Supervisor, Legal Technology), Victor M. Vega (Senior IT Help Desk Associate), Phylicia Williams (IT Help Desk Technician), Kelly Beaubrun (IT Support), Drake Rebman (Litigation Technology Specialist). No direct-dial numbers shown for these contacts; no export used (14 credits left)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Non-profit legal aid. Selected from ZoomInfo person search filtered to Brooklyn Defender Services + IT/Salesforce/Technology job titles (10 results). Licari (Dir IT) is the likely decision maker, Cage (Mgr IT Support) the manager, Barber (Sr Salesforce Admin) the incumbent/technical stakeholder. Other relevant names seen: Noel Santiago (Salesforce Administrator, nsantiago@bds.org), Peter Diller (Supervisor, Legal Technology), Victor M. Vega (Senior IT Help Desk Associate), Phylicia Williams (IT Help Desk Technician), Kelly Beaubrun (IT Support), Drake Rebman (Litigation Technology Specialist). No direct-dial numbers shown for these contacts; no export used (14 credits left)."
   },
   {
     "company": "Brooklyn Defender Services",
@@ -17852,7 +19488,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Brooklyn, New York",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/10147169496/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Non-profit legal aid. Selected from ZoomInfo person search filtered to Brooklyn Defender Services + IT/Salesforce/Technology job titles (10 results). Licari (Dir IT) is the likely decision maker, Cage (Mgr IT Support) the manager, Barber (Sr Salesforce Admin) the incumbent/technical stakeholder. Other relevant names seen: Noel Santiago (Salesforce Administrator, nsantiago@bds.org), Peter Diller (Supervisor, Legal Technology), Victor M. Vega (Senior IT Help Desk Associate), Phylicia Williams (IT Help Desk Technician), Kelly Beaubrun (IT Support), Drake Rebman (Litigation Technology Specialist). No direct-dial numbers shown for these contacts; no export used (14 credits left)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Non-profit legal aid. Selected from ZoomInfo person search filtered to Brooklyn Defender Services + IT/Salesforce/Technology job titles (10 results). Licari (Dir IT) is the likely decision maker, Cage (Mgr IT Support) the manager, Barber (Sr Salesforce Admin) the incumbent/technical stakeholder. Other relevant names seen: Noel Santiago (Salesforce Administrator, nsantiago@bds.org), Peter Diller (Supervisor, Legal Technology), Victor M. Vega (Senior IT Help Desk Associate), Phylicia Williams (IT Help Desk Technician), Kelly Beaubrun (IT Support), Drake Rebman (Litigation Technology Specialist). No direct-dial numbers shown for these contacts; no export used (14 credits left)."
   },
   {
     "company": "DAT Freight & Analytics",
@@ -17867,7 +19503,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Denver, Colorado",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2773842589",
     "pulled_from": "ZoomInfo",
-    "notes": "ZoomInfo lists DAT HQ as Beaverton, OR; Denver CO is the local office (Minish and Mishchuk are Denver-based). Two title searches on company 346985776: (1) Salesforce/IT/Business Systems/CIO/TA = 11 results, (2) CIO/CTO/VP-Director Technology/Engineering = mostly product-engineering directors (Shelley Bower VP Engineering, Kiomars Nassiri Sr Dir Technology, etc.), no CIO/VP IT listed. Picked the IT manager, the senior Salesforce admin (would manage/peer an Admin II), and the senior TA recruiter. Other Salesforce staff seen: Leigh Villahermosa (Enterprise Platform Salesforce Administrator), Himanshu Mittal (Sr SF Marketing Cloud Specialist). No direct dials in ZoomInfo; only HQ line, plus one mobile. No export used (14 credits preserved)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. ZoomInfo lists DAT HQ as Beaverton, OR; Denver CO is the local office (Minish and Mishchuk are Denver-based). Two title searches on company 346985776: (1) Salesforce/IT/Business Systems/CIO/TA = 11 results, (2) CIO/CTO/VP-Director Technology/Engineering = mostly product-engineering directors (Shelley Bower VP Engineering, Kiomars Nassiri Sr Dir Technology, etc.), no CIO/VP IT listed. Picked the IT manager, the senior Salesforce admin (would manage/peer an Admin II), and the senior TA recruiter. Other Salesforce staff seen: Leigh Villahermosa (Enterprise Platform Salesforce Administrator), Himanshu Mittal (Sr SF Marketing Cloud Specialist). No direct dials in ZoomInfo; only HQ line, plus one mobile. No export used (14 credits preserved)."
   },
   {
     "company": "DAT Freight & Analytics",
@@ -17882,7 +19518,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Denver, Colorado",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/8554597991",
     "pulled_from": "ZoomInfo",
-    "notes": "ZoomInfo lists DAT HQ as Beaverton, OR; Denver CO is the local office (Minish and Mishchuk are Denver-based). Two title searches on company 346985776: (1) Salesforce/IT/Business Systems/CIO/TA = 11 results, (2) CIO/CTO/VP-Director Technology/Engineering = mostly product-engineering directors (Shelley Bower VP Engineering, Kiomars Nassiri Sr Dir Technology, etc.), no CIO/VP IT listed. Picked the IT manager, the senior Salesforce admin (would manage/peer an Admin II), and the senior TA recruiter. Other Salesforce staff seen: Leigh Villahermosa (Enterprise Platform Salesforce Administrator), Himanshu Mittal (Sr SF Marketing Cloud Specialist). No direct dials in ZoomInfo; only HQ line, plus one mobile. No export used (14 credits preserved)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. ZoomInfo lists DAT HQ as Beaverton, OR; Denver CO is the local office (Minish and Mishchuk are Denver-based). Two title searches on company 346985776: (1) Salesforce/IT/Business Systems/CIO/TA = 11 results, (2) CIO/CTO/VP-Director Technology/Engineering = mostly product-engineering directors (Shelley Bower VP Engineering, Kiomars Nassiri Sr Dir Technology, etc.), no CIO/VP IT listed. Picked the IT manager, the senior Salesforce admin (would manage/peer an Admin II), and the senior TA recruiter. Other Salesforce staff seen: Leigh Villahermosa (Enterprise Platform Salesforce Administrator), Himanshu Mittal (Sr SF Marketing Cloud Specialist). No direct dials in ZoomInfo; only HQ line, plus one mobile. No export used (14 credits preserved)."
   },
   {
     "company": "DAT Freight & Analytics",
@@ -17897,7 +19533,7 @@ const STAFFING_CONTACTS = [
     "city_state": "United States (city hidden)",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2662902741",
     "pulled_from": "ZoomInfo",
-    "notes": "ZoomInfo lists DAT HQ as Beaverton, OR; Denver CO is the local office (Minish and Mishchuk are Denver-based). Two title searches on company 346985776: (1) Salesforce/IT/Business Systems/CIO/TA = 11 results, (2) CIO/CTO/VP-Director Technology/Engineering = mostly product-engineering directors (Shelley Bower VP Engineering, Kiomars Nassiri Sr Dir Technology, etc.), no CIO/VP IT listed. Picked the IT manager, the senior Salesforce admin (would manage/peer an Admin II), and the senior TA recruiter. Other Salesforce staff seen: Leigh Villahermosa (Enterprise Platform Salesforce Administrator), Himanshu Mittal (Sr SF Marketing Cloud Specialist). No direct dials in ZoomInfo; only HQ line, plus one mobile. No export used (14 credits preserved)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. ZoomInfo lists DAT HQ as Beaverton, OR; Denver CO is the local office (Minish and Mishchuk are Denver-based). Two title searches on company 346985776: (1) Salesforce/IT/Business Systems/CIO/TA = 11 results, (2) CIO/CTO/VP-Director Technology/Engineering = mostly product-engineering directors (Shelley Bower VP Engineering, Kiomars Nassiri Sr Dir Technology, etc.), no CIO/VP IT listed. Picked the IT manager, the senior Salesforce admin (would manage/peer an Admin II), and the senior TA recruiter. Other Salesforce staff seen: Leigh Villahermosa (Enterprise Platform Salesforce Administrator), Himanshu Mittal (Sr SF Marketing Cloud Specialist). No direct dials in ZoomInfo; only HQ line, plus one mobile. No export used (14 credits preserved)."
   },
   {
     "company": "BioStem Technologies",
@@ -17912,7 +19548,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Fort Lauderdale, FL",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/3516256965/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "ZoomInfo company profile 371554049 (biostemtechnologies.com; corporate email domain is biostemtech.com). 56 contacts on file. Filtering the company's contacts by Department = Information Technology returned 0 results, so there is no CIO/VP IT/Director IT/Salesforce/Business Systems titled contact in ZoomInfo for BioStem; no Talent Acquisition title either. Picked the closest fits: Director of Business Operations (most likely Salesforce/business-systems owner), Director of Human Resources (hiring owner), and the CFO (budget/exec sponsor). Other candidates seen but without captured contact detail: Andrew Van Vurst (COO), Janice Thomas (Manager, Business Operations), Kerry Cimber (Senior HR Business Partner), Michelle del Valle (Director, Marketing Operations). No direct-dial numbers were shown for any of these contacts (only HQ + mobile); direct_phone left empty. No Export used. Session was heavily disrupted by repeated 'Aw, Snap!' tab crashes and spurious navigations/typing; each crash was recovered via Reload."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. ZoomInfo company profile 371554049 (biostemtechnologies.com; corporate email domain is biostemtech.com). 56 contacts on file. Filtering the company's contacts by Department = Information Technology returned 0 results, so there is no CIO/VP IT/Director IT/Salesforce/Business Systems titled contact in ZoomInfo for BioStem; no Talent Acquisition title either. Picked the closest fits: Director of Business Operations (most likely Salesforce/business-systems owner), Director of Human Resources (hiring owner), and the CFO (budget/exec sponsor). Other candidates seen but without captured contact detail: Andrew Van Vurst (COO), Janice Thomas (Manager, Business Operations), Kerry Cimber (Senior HR Business Partner), Michelle del Valle (Director, Marketing Operations). No direct-dial numbers were shown for any of these contacts (only HQ + mobile); direct_phone left empty. No Export used. Session was heavily disrupted by repeated 'Aw, Snap!' tab crashes and spurious navigations/typing; each crash was recovered via Reload."
   },
   {
     "company": "BioStem Technologies",
@@ -17927,7 +19563,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Boca Raton, FL",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1269603790/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "ZoomInfo company profile 371554049 (biostemtechnologies.com; corporate email domain is biostemtech.com). 56 contacts on file. Filtering the company's contacts by Department = Information Technology returned 0 results, so there is no CIO/VP IT/Director IT/Salesforce/Business Systems titled contact in ZoomInfo for BioStem; no Talent Acquisition title either. Picked the closest fits: Director of Business Operations (most likely Salesforce/business-systems owner), Director of Human Resources (hiring owner), and the CFO (budget/exec sponsor). Other candidates seen but without captured contact detail: Andrew Van Vurst (COO), Janice Thomas (Manager, Business Operations), Kerry Cimber (Senior HR Business Partner), Michelle del Valle (Director, Marketing Operations). No direct-dial numbers were shown for any of these contacts (only HQ + mobile); direct_phone left empty. No Export used. Session was heavily disrupted by repeated 'Aw, Snap!' tab crashes and spurious navigations/typing; each crash was recovered via Reload."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. ZoomInfo company profile 371554049 (biostemtechnologies.com; corporate email domain is biostemtech.com). 56 contacts on file. Filtering the company's contacts by Department = Information Technology returned 0 results, so there is no CIO/VP IT/Director IT/Salesforce/Business Systems titled contact in ZoomInfo for BioStem; no Talent Acquisition title either. Picked the closest fits: Director of Business Operations (most likely Salesforce/business-systems owner), Director of Human Resources (hiring owner), and the CFO (budget/exec sponsor). Other candidates seen but without captured contact detail: Andrew Van Vurst (COO), Janice Thomas (Manager, Business Operations), Kerry Cimber (Senior HR Business Partner), Michelle del Valle (Director, Marketing Operations). No direct-dial numbers were shown for any of these contacts (only HQ + mobile); direct_phone left empty. No Export used. Session was heavily disrupted by repeated 'Aw, Snap!' tab crashes and spurious navigations/typing; each crash was recovered via Reload."
   },
   {
     "company": "BioStem Technologies",
@@ -17942,7 +19578,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Fort Lauderdale, FL",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1483223979/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "ZoomInfo company profile 371554049 (biostemtechnologies.com; corporate email domain is biostemtech.com). 56 contacts on file. Filtering the company's contacts by Department = Information Technology returned 0 results, so there is no CIO/VP IT/Director IT/Salesforce/Business Systems titled contact in ZoomInfo for BioStem; no Talent Acquisition title either. Picked the closest fits: Director of Business Operations (most likely Salesforce/business-systems owner), Director of Human Resources (hiring owner), and the CFO (budget/exec sponsor). Other candidates seen but without captured contact detail: Andrew Van Vurst (COO), Janice Thomas (Manager, Business Operations), Kerry Cimber (Senior HR Business Partner), Michelle del Valle (Director, Marketing Operations). No direct-dial numbers were shown for any of these contacts (only HQ + mobile); direct_phone left empty. No Export used. Session was heavily disrupted by repeated 'Aw, Snap!' tab crashes and spurious navigations/typing; each crash was recovered via Reload."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. ZoomInfo company profile 371554049 (biostemtechnologies.com; corporate email domain is biostemtech.com). 56 contacts on file. Filtering the company's contacts by Department = Information Technology returned 0 results, so there is no CIO/VP IT/Director IT/Salesforce/Business Systems titled contact in ZoomInfo for BioStem; no Talent Acquisition title either. Picked the closest fits: Director of Business Operations (most likely Salesforce/business-systems owner), Director of Human Resources (hiring owner), and the CFO (budget/exec sponsor). Other candidates seen but without captured contact detail: Andrew Van Vurst (COO), Janice Thomas (Manager, Business Operations), Kerry Cimber (Senior HR Business Partner), Michelle del Valle (Director, Marketing Operations). No direct-dial numbers were shown for any of these contacts (only HQ + mobile); direct_phone left empty. No Export used. Session was heavily disrupted by repeated 'Aw, Snap!' tab crashes and spurious navigations/typing; each crash was recovered via Reload."
   },
   {
     "company": "ScanSource",
@@ -17957,7 +19593,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Greenville, SC",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2478610594/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "ScanSource has 936 contacts in ZoomInfo (C-Level 4, VP 29, Director 74). Filtering company=ScanSource + job title keyword 'Salesforce' returned exactly 4 people: Clayton Cockrell (Salesforce Developer II), David Fraga (Salesforce Developer), Ashley Spurgeon (Salesforce Administrator II), Vincent S. Vue (Salesforce Administrator) - i.e. an existing in-house Salesforce team, so a Salesforce Administrator II req would sit under the CTO org. Selected Kyle Gotzman (SVP & CTO, newly appointed per ZoomInfo signal - C-suite addition; predecessor Ryan Tofteland departed) as the primary decision maker, Coy Hollingsworth (VP Information Security, only IT VP with a published direct dial) as the second, and Ashley Spurgeon (incumbent Salesforce Administrator II) as the team-level reference contact. ScanSource is an existing Salesforce account (owner: Vivin Deshpande). No records exported (no credits used). Only phone numbers shown on the ZoomInfo profiles were recorded; empty string = not published."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. ScanSource has 936 contacts in ZoomInfo (C-Level 4, VP 29, Director 74). Filtering company=ScanSource + job title keyword 'Salesforce' returned exactly 4 people: Clayton Cockrell (Salesforce Developer II), David Fraga (Salesforce Developer), Ashley Spurgeon (Salesforce Administrator II), Vincent S. Vue (Salesforce Administrator) - i.e. an existing in-house Salesforce team, so a Salesforce Administrator II req would sit under the CTO org. Selected Kyle Gotzman (SVP & CTO, newly appointed per ZoomInfo signal - C-suite addition; predecessor Ryan Tofteland departed) as the primary decision maker, Coy Hollingsworth (VP Information Security, only IT VP with a published direct dial) as the second, and Ashley Spurgeon (incumbent Salesforce Administrator II) as the team-level reference contact. ScanSource is an existing Salesforce account (owner: Vivin Deshpande). No records exported (no credits used). Only phone numbers shown on the ZoomInfo profiles were recorded; empty string = not published."
   },
   {
     "company": "ScanSource",
@@ -17972,7 +19608,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Greenville, SC",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2028298468/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "ScanSource has 936 contacts in ZoomInfo (C-Level 4, VP 29, Director 74). Filtering company=ScanSource + job title keyword 'Salesforce' returned exactly 4 people: Clayton Cockrell (Salesforce Developer II), David Fraga (Salesforce Developer), Ashley Spurgeon (Salesforce Administrator II), Vincent S. Vue (Salesforce Administrator) - i.e. an existing in-house Salesforce team, so a Salesforce Administrator II req would sit under the CTO org. Selected Kyle Gotzman (SVP & CTO, newly appointed per ZoomInfo signal - C-suite addition; predecessor Ryan Tofteland departed) as the primary decision maker, Coy Hollingsworth (VP Information Security, only IT VP with a published direct dial) as the second, and Ashley Spurgeon (incumbent Salesforce Administrator II) as the team-level reference contact. ScanSource is an existing Salesforce account (owner: Vivin Deshpande). No records exported (no credits used). Only phone numbers shown on the ZoomInfo profiles were recorded; empty string = not published."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. ScanSource has 936 contacts in ZoomInfo (C-Level 4, VP 29, Director 74). Filtering company=ScanSource + job title keyword 'Salesforce' returned exactly 4 people: Clayton Cockrell (Salesforce Developer II), David Fraga (Salesforce Developer), Ashley Spurgeon (Salesforce Administrator II), Vincent S. Vue (Salesforce Administrator) - i.e. an existing in-house Salesforce team, so a Salesforce Administrator II req would sit under the CTO org. Selected Kyle Gotzman (SVP & CTO, newly appointed per ZoomInfo signal - C-suite addition; predecessor Ryan Tofteland departed) as the primary decision maker, Coy Hollingsworth (VP Information Security, only IT VP with a published direct dial) as the second, and Ashley Spurgeon (incumbent Salesforce Administrator II) as the team-level reference contact. ScanSource is an existing Salesforce account (owner: Vivin Deshpande). No records exported (no credits used). Only phone numbers shown on the ZoomInfo profiles were recorded; empty string = not published."
   },
   {
     "company": "ScanSource",
@@ -17987,7 +19623,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Greenville, SC",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/8189381793/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "ScanSource has 936 contacts in ZoomInfo (C-Level 4, VP 29, Director 74). Filtering company=ScanSource + job title keyword 'Salesforce' returned exactly 4 people: Clayton Cockrell (Salesforce Developer II), David Fraga (Salesforce Developer), Ashley Spurgeon (Salesforce Administrator II), Vincent S. Vue (Salesforce Administrator) - i.e. an existing in-house Salesforce team, so a Salesforce Administrator II req would sit under the CTO org. Selected Kyle Gotzman (SVP & CTO, newly appointed per ZoomInfo signal - C-suite addition; predecessor Ryan Tofteland departed) as the primary decision maker, Coy Hollingsworth (VP Information Security, only IT VP with a published direct dial) as the second, and Ashley Spurgeon (incumbent Salesforce Administrator II) as the team-level reference contact. ScanSource is an existing Salesforce account (owner: Vivin Deshpande). No records exported (no credits used). Only phone numbers shown on the ZoomInfo profiles were recorded; empty string = not published."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. ScanSource has 936 contacts in ZoomInfo (C-Level 4, VP 29, Director 74). Filtering company=ScanSource + job title keyword 'Salesforce' returned exactly 4 people: Clayton Cockrell (Salesforce Developer II), David Fraga (Salesforce Developer), Ashley Spurgeon (Salesforce Administrator II), Vincent S. Vue (Salesforce Administrator) - i.e. an existing in-house Salesforce team, so a Salesforce Administrator II req would sit under the CTO org. Selected Kyle Gotzman (SVP & CTO, newly appointed per ZoomInfo signal - C-suite addition; predecessor Ryan Tofteland departed) as the primary decision maker, Coy Hollingsworth (VP Information Security, only IT VP with a published direct dial) as the second, and Ashley Spurgeon (incumbent Salesforce Administrator II) as the team-level reference contact. ScanSource is an existing Salesforce account (owner: Vivin Deshpande). No records exported (no credits used). Only phone numbers shown on the ZoomInfo profiles were recorded; empty string = not published."
   },
   {
     "company": "Formerra",
@@ -18002,7 +19638,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Cleveland, OH",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/602491008/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Verified live in ZoomInfo SalesOS (logged in as RS) 2026-08-24; no export used, no phones invented. Formerra: 221 contacts on file (4 C-level, 5 VP, 10 Director). Best 3 buyers for a Salesforce Administrator engagement: Ross Gallup (VP IT, new hire Jan 2026), Anthony Borovica (VP Digital Transformation, CRM/transformation budget), Michelle Fry (Director Application Development). Salesforce-adjacent staff also on file: Aaron Wollitz (Salesforce Solutions Architect), Mitch Springer (Director Digital Transformation), Nicholas Mabie (Application Development Technical Services). Empty direct_phone = not shown in ZoomInfo."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Verified live in ZoomInfo SalesOS (logged in as RS) 2026-08-24; no export used, no phones invented. Formerra: 221 contacts on file (4 C-level, 5 VP, 10 Director). Best 3 buyers for a Salesforce Administrator engagement: Ross Gallup (VP IT, new hire Jan 2026), Anthony Borovica (VP Digital Transformation, CRM/transformation budget), Michelle Fry (Director Application Development). Salesforce-adjacent staff also on file: Aaron Wollitz (Salesforce Solutions Architect), Mitch Springer (Director Digital Transformation), Nicholas Mabie (Application Development Technical Services). Empty direct_phone = not shown in ZoomInfo."
   },
   {
     "company": "Formerra",
@@ -18017,7 +19653,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Gates Mills, OH",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/14434718727/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Verified live in ZoomInfo SalesOS (logged in as RS) 2026-08-24; no export used, no phones invented. Formerra: 221 contacts on file (4 C-level, 5 VP, 10 Director). Best 3 buyers for a Salesforce Administrator engagement: Ross Gallup (VP IT, new hire Jan 2026), Anthony Borovica (VP Digital Transformation, CRM/transformation budget), Michelle Fry (Director Application Development). Salesforce-adjacent staff also on file: Aaron Wollitz (Salesforce Solutions Architect), Mitch Springer (Director Digital Transformation), Nicholas Mabie (Application Development Technical Services). Empty direct_phone = not shown in ZoomInfo."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Verified live in ZoomInfo SalesOS (logged in as RS) 2026-08-24; no export used, no phones invented. Formerra: 221 contacts on file (4 C-level, 5 VP, 10 Director). Best 3 buyers for a Salesforce Administrator engagement: Ross Gallup (VP IT, new hire Jan 2026), Anthony Borovica (VP Digital Transformation, CRM/transformation budget), Michelle Fry (Director Application Development). Salesforce-adjacent staff also on file: Aaron Wollitz (Salesforce Solutions Architect), Mitch Springer (Director Digital Transformation), Nicholas Mabie (Application Development Technical Services). Empty direct_phone = not shown in ZoomInfo."
   },
   {
     "company": "Formerra",
@@ -18032,7 +19668,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Arlington, TN",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/5809499991/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Verified live in ZoomInfo SalesOS (logged in as RS) 2026-08-24; no export used, no phones invented. Formerra: 221 contacts on file (4 C-level, 5 VP, 10 Director). Best 3 buyers for a Salesforce Administrator engagement: Ross Gallup (VP IT, new hire Jan 2026), Anthony Borovica (VP Digital Transformation, CRM/transformation budget), Michelle Fry (Director Application Development). Salesforce-adjacent staff also on file: Aaron Wollitz (Salesforce Solutions Architect), Mitch Springer (Director Digital Transformation), Nicholas Mabie (Application Development Technical Services). Empty direct_phone = not shown in ZoomInfo."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Verified live in ZoomInfo SalesOS (logged in as RS) 2026-08-24; no export used, no phones invented. Formerra: 221 contacts on file (4 C-level, 5 VP, 10 Director). Best 3 buyers for a Salesforce Administrator engagement: Ross Gallup (VP IT, new hire Jan 2026), Anthony Borovica (VP Digital Transformation, CRM/transformation budget), Michelle Fry (Director Application Development). Salesforce-adjacent staff also on file: Aaron Wollitz (Salesforce Solutions Architect), Mitch Springer (Director Digital Transformation), Nicholas Mabie (Application Development Technical Services). Empty direct_phone = not shown in ZoomInfo."
   },
   {
     "company": "Desert Financial Federal Credit Union",
@@ -18046,7 +19682,8 @@ const STAFFING_CONTACTS = [
     "email": "allyson.lower@desertfinancial.com",
     "city_state": "Gilbert, Arizona",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/9004388924/contact-profile",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "Desert Financial Federal Credit Union",
@@ -18060,7 +19697,8 @@ const STAFFING_CONTACTS = [
     "email": "travis.wilbeck@desertfinancial.com",
     "city_state": "Phoenix, Arizona",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/9868879099/contact-profile",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "Desert Financial Federal Credit Union",
@@ -18074,7 +19712,8 @@ const STAFFING_CONTACTS = [
     "email": "carlie.venable@desertfinancial.com",
     "city_state": "Phoenix, Arizona",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/3146897273/contact-profile",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "DaBella",
@@ -18088,7 +19727,8 @@ const STAFFING_CONTACTS = [
     "email": "chet.white@dabella.us",
     "city_state": "Austin, Texas",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1957508969/contact-profile",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "DaBella",
@@ -18102,7 +19742,8 @@ const STAFFING_CONTACTS = [
     "email": "tperez@dabella.us",
     "city_state": "Austin, Texas",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2855298634/contact-profile",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "DaBella",
@@ -18116,7 +19757,8 @@ const STAFFING_CONTACTS = [
     "email": "qwest@dabella.us",
     "city_state": "West Virginia, United States",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/9719863359/contact-profile",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "Batteries Plus",
@@ -18130,7 +19772,8 @@ const STAFFING_CONTACTS = [
     "email": "kmalreddy@batteriesplus.com",
     "city_state": "Milwaukee, WI",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/9195472609/contact-profile?profileId=9195472609",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "Batteries Plus",
@@ -18144,7 +19787,8 @@ const STAFFING_CONTACTS = [
     "email": "ddugan@batteriesplus.com",
     "city_state": "Milwaukee, WI",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1433776498/contact-profile?profileId=1433776498",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "Batteries Plus",
@@ -18158,7 +19802,8 @@ const STAFFING_CONTACTS = [
     "email": "stremaine@batteriesplus.com",
     "city_state": "Hartland, WI",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/-1860446097/contact-profile?profileId=-1860446097",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "TaxSlayer",
@@ -18172,7 +19817,8 @@ const STAFFING_CONTACTS = [
     "email": "pmourfield@taxslayer.com",
     "city_state": "Augusta, Georgia",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/9099066409/contact-profile",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "TaxSlayer",
@@ -18186,7 +19832,8 @@ const STAFFING_CONTACTS = [
     "email": "brhea@taxslayer.com",
     "city_state": "Augusta, Georgia",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1937319996/contact-profile",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "TaxSlayer",
@@ -18200,7 +19847,8 @@ const STAFFING_CONTACTS = [
     "email": "mtucker@taxslayer.com",
     "city_state": "Charlotte, North Carolina",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/5331919599/contact-profile",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "Banner Engineering",
@@ -18214,7 +19862,8 @@ const STAFFING_CONTACTS = [
     "email": "abarnauskas@bannerengineering.com",
     "city_state": "Minneapolis, Minnesota",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/72014984/contact-profile",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "Banner Engineering",
@@ -18228,7 +19877,8 @@ const STAFFING_CONTACTS = [
     "email": "wbirnbaum@bannerengineering.com",
     "city_state": "Minneapolis, Minnesota",
     "zoominfo_url": "",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "Banner Engineering",
@@ -18242,7 +19892,8 @@ const STAFFING_CONTACTS = [
     "email": "jplaisted@bannerengineering.com",
     "city_state": "Minneapolis, Minnesota",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1888752971/contact-profile",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "908 Devices",
@@ -18256,7 +19907,8 @@ const STAFFING_CONTACTS = [
     "email": "sgrams@908devices.com",
     "city_state": "Boston, USA",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1867208982/contact-profile",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "West Shore Home",
@@ -18270,7 +19922,8 @@ const STAFFING_CONTACTS = [
     "email": "erik.ovalle@westshorehome.com",
     "city_state": "Harrisburg, USA",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/6583969787/contact-profile",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "West Shore Home",
@@ -18284,7 +19937,8 @@ const STAFFING_CONTACTS = [
     "email": "",
     "city_state": "Minneapolis, USA",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1294605443/contact-profile?profileId=1294605443",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "West Shore Home",
@@ -18298,7 +19952,8 @@ const STAFFING_CONTACTS = [
     "email": "caleb.schwarze@westshorehome.com",
     "city_state": "",
     "zoominfo_url": "",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "Canopy",
@@ -18312,7 +19967,8 @@ const STAFFING_CONTACTS = [
     "email": "karina@canopy.org",
     "city_state": "San Francisco, California, United States",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/5334249335/contact-profile?profileId=5334249335",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "Canopy",
@@ -18326,7 +19982,8 @@ const STAFFING_CONTACTS = [
     "email": "natalie@canopy.org",
     "city_state": "Palo Alto, California, 94303, United States",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1118364967/contact-profile?profileId=1118364967",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "Everlight Solar",
@@ -18340,7 +19997,8 @@ const STAFFING_CONTACTS = [
     "email": "",
     "city_state": "Dallas, Texas, United States",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/15893903047/contact-profile?profileId=15893903047",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "Everlight Solar",
@@ -18354,7 +20012,8 @@ const STAFFING_CONTACTS = [
     "email": "anu_ekunwe@everlightsolar.com",
     "city_state": "Verona, Wisconsin, 53593, United States",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2367114671/contact-profile?profileId=2367114671",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "Everlight Solar",
@@ -18368,7 +20027,8 @@ const STAFFING_CONTACTS = [
     "email": "shashi_dongur@everlightsolar.com",
     "city_state": "The Colony, Texas, 75056, United States",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/7917139375/contact-profile?profileId=7917139375",
-    "pulled_from": "ZoomInfo"
+    "pulled_from": "ZoomInfo",
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. "
   },
   {
     "company": "J.T.M. Food Group",
@@ -18383,7 +20043,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Cincinnati, Ohio",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2748748475/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Most senior IT hire-maker is John Igel (IT Manager, Systems & Data). No CIO/VP IT/Salesforce title in ZoomInfo."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Most senior IT hire-maker is John Igel (IT Manager, Systems & Data). No CIO/VP IT/Salesforce title in ZoomInfo."
   },
   {
     "company": "J.T.M. Food Group",
@@ -18398,7 +20058,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Harrison, Ohio",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/3258663489/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "IT contact at JTM Food Group (Harrison, OH)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. IT contact at JTM Food Group (Harrison, OH)."
   },
   {
     "company": "J.T.M. Food Group",
@@ -18413,7 +20073,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Cincinnati, Ohio",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/3259700031/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "IT contact at JTM Food Group (Harrison, OH)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. IT contact at JTM Food Group (Harrison, OH)."
   },
   {
     "company": "Just A Start",
@@ -18428,7 +20088,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Boston, MA",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1359274260/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Salesforce Administrator since Sep 2022. No business email on file in ZoomInfo."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Salesforce Administrator since Sep 2022. No business email on file in ZoomInfo."
   },
   {
     "company": "Just A Start",
@@ -18443,7 +20103,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Cambridge, MA",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/9928134988/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "IT Consultant since Jan 2018. ZoomInfo shows Notice Provided Date March 1, 2026 \u2014 verify before outreach."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. IT Consultant since Jan 2018. ZoomInfo shows Notice Provided Date March 1, 2026 — verify before outreach."
   },
   {
     "company": "Just A Start",
@@ -18458,7 +20118,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Cambridge, MA",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1269780034/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "CFO / likely IT budget owner (no CIO at this 11\u201350 person nonprofit). ZoomInfo shows Notice Provided Date March 20, 2026 \u2014 verify before outreach."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. CFO / likely IT budget owner (no CIO at this 11–50 person nonprofit). ZoomInfo shows Notice Provided Date March 20, 2026 — verify before outreach."
   },
   {
     "company": "Lowell Five Bank",
@@ -18473,7 +20133,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Tewksbury, MA",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/14519402873/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "SVP & CIO \u2014 primary IT/Salesforce hiring decision-maker. No dedicated Salesforce admin title at this bank."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. SVP & CIO — primary IT/Salesforce hiring decision-maker. No dedicated Salesforce admin title at this bank."
   },
   {
     "company": "Lowell Five Bank",
@@ -18488,7 +20148,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Boston, MA",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/925932320/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "VP Network Systems. ZoomInfo shows Notice Provided Date Dec 12, 2025 \u2014 possible departure."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. VP Network Systems. ZoomInfo shows Notice Provided Date Dec 12, 2025 — possible departure."
   },
   {
     "company": "Lowell Five Bank",
@@ -18503,7 +20163,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Boston, MA",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/3228965739?profileId=3228965739",
     "pulled_from": "ZoomInfo",
-    "notes": "AVP Network & Systems."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. AVP Network & Systems."
   },
   {
     "company": "Meta Power Solutions",
@@ -18518,7 +20178,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Lake Park, Florida",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/17654858054/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Only technology exec in ZoomInfo (VP Technology AI & Automation). No CIO/Salesforce title at this company."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Only technology exec in ZoomInfo (VP Technology AI & Automation). No CIO/Salesforce title at this company."
   },
   {
     "company": "Meta Power Solutions",
@@ -18533,7 +20193,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Lake Park, Florida",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/12228519951/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "HR Director \u2014 hiring path fallback (no IT director on file)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. HR Director — hiring path fallback (no IT director on file)."
   },
   {
     "company": "Meta Power Solutions",
@@ -18548,7 +20208,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Palm Beach Gardens, Florida",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/14696380051/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Technical Recruiter, started Feb 2026."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Technical Recruiter, started Feb 2026."
   },
   {
     "company": "Northern Manhattan Improvement Corporation (NMIC)",
@@ -18563,7 +20223,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Easton, Pennsylvania (works for NYC HQ)",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/-1658522805/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Director of Technology & Information Systems \u2014 top IT hire-maker. ZoomInfo Notice Provided Date Feb 2026 \u2014 verify before outreach. No Salesforce title at NMIC."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Director of Technology & Information Systems — top IT hire-maker. ZoomInfo Notice Provided Date Feb 2026 — verify before outreach. No Salesforce title at NMIC."
   },
   {
     "company": "Northern Manhattan Improvement Corporation (NMIC)",
@@ -18578,7 +20238,7 @@ const STAFFING_CONTACTS = [
     "city_state": "New York City, New York",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/3366643982/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Manager, Data Systems. ZoomInfo Notice Provided Date Dec 2025 \u2014 verify before outreach."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Manager, Data Systems. ZoomInfo Notice Provided Date Dec 2025 — verify before outreach."
   },
   {
     "company": "Northern Manhattan Improvement Corporation (NMIC)",
@@ -18593,7 +20253,7 @@ const STAFFING_CONTACTS = [
     "city_state": "New York City, New York",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1231985540/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Deputy Executive Director / likely IT budget owner (no CIO at this nonprofit)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Deputy Executive Director / likely IT budget owner (no CIO at this nonprofit)."
   },
   {
     "company": "RainFocus",
@@ -18608,7 +20268,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Salt Lake City, Utah",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2683375750/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "VP Software Development \u2014 senior tech hire-maker (no CIO/VP IT on file)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. VP Software Development — senior tech hire-maker (no CIO/VP IT on file)."
   },
   {
     "company": "RainFocus",
@@ -18623,7 +20283,7 @@ const STAFFING_CONTACTS = [
     "city_state": "West Arm, Ontario, Canada",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1949788228/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Salesforce Developer & Administrator. ZoomInfo Notice Provided Date Feb 11, 2026 \u2014 verify before outreach."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Salesforce Developer & Administrator. ZoomInfo Notice Provided Date Feb 11, 2026 — verify before outreach."
   },
   {
     "company": "RainFocus",
@@ -18638,7 +20298,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Central Square, New York",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2078050007/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Senior Salesforce Administrator."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Senior Salesforce Administrator."
   },
   {
     "company": "WS Development",
@@ -18653,7 +20313,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Chestnut Hill, MA",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/10490894043/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Infrastructure Senior Director, IT \u2014 top hire-maker. No Salesforce title at this company."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Infrastructure Senior Director, IT — top hire-maker. No Salesforce title at this company."
   },
   {
     "company": "WS Development",
@@ -18668,7 +20328,7 @@ const STAFFING_CONTACTS = [
     "city_state": "",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2797818129/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Information Systems Director, Support Services."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Information Systems Director, Support Services."
   },
   {
     "company": "WS Development",
@@ -18683,7 +20343,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Chestnut Hill, MA",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/17444665058/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "IT Specialist (junior; HQ phone only, no email)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. IT Specialist (junior; HQ phone only, no email)."
   },
   {
     "company": "Acrisure Mortgage, LLC",
@@ -18698,7 +20358,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Star, Texas",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/4283004641/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "IT Help Desk Manager \u2014 most senior IT title at this 11\u201350 person mortgage unit. No CIO/Salesforce title on file. ZoomInfo HQ number looks bad (+49\u2026) so left blank."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. IT Help Desk Manager — most senior IT title at this 11–50 person mortgage unit. No CIO/Salesforce title on file. ZoomInfo HQ number looks bad (+49…) so left blank."
   },
   {
     "company": "Acrisure Mortgage, LLC",
@@ -18713,7 +20373,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Orlando, Florida",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/8859839645/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "RPA Team Lead. ZoomInfo HQ number looks bad (+49\u2026) so left blank."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. RPA Team Lead. ZoomInfo HQ number looks bad (+49…) so left blank."
   },
   {
     "company": "Acrisure Mortgage, LLC",
@@ -18728,7 +20388,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Orlando, Florida",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/5461838838/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "VP Human Resources \u2014 hiring path (tiny IT bench). ZoomInfo HQ number looks bad (+49\u2026) so left blank."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. VP Human Resources — hiring path (tiny IT bench). ZoomInfo HQ number looks bad (+49…) so left blank."
   },
   {
     "company": "Warren CAT",
@@ -18743,7 +20403,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Midland, Texas",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1445116098/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "IT Manager \u2014 most senior IT title (no CIO/VP IT on file)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. IT Manager — most senior IT title (no CIO/VP IT on file)."
   },
   {
     "company": "Warren CAT",
@@ -18758,7 +20418,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Lubbock, Texas",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1169205580/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Salesforce Administrator. No business email in ZoomInfo."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Salesforce Administrator. No business email in ZoomInfo."
   },
   {
     "company": "Warren CAT",
@@ -18773,7 +20433,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Spring, Texas",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/3162613973/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Recruiting Supervisor \u2014 staffing path. No business email in ZoomInfo."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Recruiting Supervisor — staffing path. No business email in ZoomInfo."
   },
   {
     "company": "Bankers Financial Corporation",
@@ -18788,7 +20448,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Clearwater, Florida",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1875605514/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "CIO \u2014 primary Salesforce/IT hiring decision-maker. No Salesforce admin title on file."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. CIO — primary Salesforce/IT hiring decision-maker. No Salesforce admin title on file."
   },
   {
     "company": "Bankers Financial Corporation",
@@ -18803,7 +20463,7 @@ const STAFFING_CONTACTS = [
     "city_state": "",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1771672428/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Telecom Systems Engineer (IC, not a decider)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Telecom Systems Engineer (IC, not a decider)."
   },
   {
     "company": "Bankers Financial Corporation",
@@ -18818,52 +20478,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Tampa, Florida",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/11781512883/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Infrastructure as Code Engineer (IC, not a decider)."
-  },
-  {
-    "company": "Salas O'Brien (Haag)",
-    "domain": "salasobrien.com",
-    "name": "Danny Vogt",
-    "title": "Chief Information Officer",
-    "department": "Information Technology",
-    "phone_direct": "",
-    "phone_mobile": "(949) 524-0630",
-    "phone_hq": "(949) 753-1553",
-    "email": "",
-    "city_state": "Laguna Beach, California",
-    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/6123054747/contact-profile",
-    "pulled_from": "ZoomInfo",
-    "notes": "CIO at parent Salas O'Brien (Haag unit has no IT leadership in ZoomInfo). No email on file."
-  },
-  {
-    "company": "Salas O'Brien (Haag)",
-    "domain": "salasobrien.com",
-    "name": "Joseph Howard House",
-    "title": "Director, Enterprise Applications & Integrations",
-    "department": "Information Technology",
-    "phone_direct": "(513) 618-4765",
-    "phone_mobile": "(513) 913-6218",
-    "phone_hq": "(949) 753-1553",
-    "email": "joe.house@salasobrien.com",
-    "city_state": "Cincinnati, Ohio",
-    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2094602508/contact-profile",
-    "pulled_from": "ZoomInfo",
-    "notes": "Director, Enterprise Applications & Integrations \u2014 closest Salesforce/apps owner."
-  },
-  {
-    "company": "Salas O'Brien (Haag)",
-    "domain": "salasobrien.com",
-    "name": "William P. Proffitt",
-    "title": "Manager, Information Technology Services",
-    "department": "Information Technology",
-    "phone_direct": "(804) 377-7685",
-    "phone_mobile": "(804) 277-5155",
-    "phone_hq": "(949) 753-1553",
-    "email": "wproffitt@salasobrien.com",
-    "city_state": "Mechanicsville, Virginia",
-    "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1927818330/contact-profile",
-    "pulled_from": "ZoomInfo",
-    "notes": "Manager, IT Services."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Infrastructure as Code Engineer (IC, not a decider)."
   },
   {
     "company": "AQR Capital Management",
@@ -18878,7 +20493,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Dallas, Texas",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/9005650394/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Director, IT \u2014 most senior IT title found (no CIO/Salesforce admin on file). HQ phone only, no email."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Director, IT — most senior IT title found (no CIO/Salesforce admin on file). HQ phone only, no email."
   },
   {
     "company": "AQR Capital Management",
@@ -18893,7 +20508,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Greenwich, Connecticut",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1892737891/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "VP Infrastructure \u2014 best-phoned IT exec."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. VP Infrastructure — best-phoned IT exec."
   },
   {
     "company": "AQR Capital Management",
@@ -18908,7 +20523,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Stamford, Texas",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1936990694/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Head of Cloud Services. ZoomInfo local shows Stamford TX; profile describes Greenwich CT."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Head of Cloud Services. ZoomInfo local shows Stamford TX; profile describes Greenwich CT."
   },
   {
     "company": "Alliance Health System",
@@ -18923,7 +20538,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Morganville, New Jersey",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/5046800990/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "CTO \u2014 top IT/Salesforce hiring decision-maker. Company also has two Assistant Salesforce Administrators in ZoomInfo (Justin Biancamano, Nikita Tomar) not opened this pass."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. CTO — top IT/Salesforce hiring decision-maker. Company also has two Assistant Salesforce Administrators in ZoomInfo (Justin Biancamano, Nikita Tomar) not opened this pass."
   },
   {
     "company": "Alliance Health System",
@@ -18938,7 +20553,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Morganville, New Jersey",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/16182685155/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Senior IT Liaison."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Senior IT Liaison."
   },
   {
     "company": "Alliance Health System",
@@ -18953,7 +20568,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Morganville, New Jersey",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/17350764559/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "IT Liaison (HQ phone only)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. IT Liaison (HQ phone only)."
   },
   {
     "company": "Bonnell Aluminum",
@@ -18968,7 +20583,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Newnan, Georgia",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1578889981/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Director, Enterprise Applications \u2014 top Salesforce/apps hire-maker (no CIO on file)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Director, Enterprise Applications — top Salesforce/apps hire-maker (no CIO on file)."
   },
   {
     "company": "Bonnell Aluminum",
@@ -18983,7 +20598,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Atlanta, Georgia",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/-1228620404/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "IT Manager."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. IT Manager."
   },
   {
     "company": "Bonnell Aluminum",
@@ -18998,7 +20613,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Newnan, Georgia",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2083821877/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "IT Operations Manager."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. IT Operations Manager."
   },
   {
     "company": "CorVel Corporation",
@@ -19013,7 +20628,7 @@ const STAFFING_CONTACTS = [
     "city_state": "West Virginia, United States",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/8559963268/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "CIO. ZoomInfo size is 5,001\u201310,000 (over the usual mid-market cap). No Salesforce title on file."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. CIO. ZoomInfo size is 5,001–10,000 (over the usual mid-market cap). No Salesforce title on file."
   },
   {
     "company": "CorVel Corporation",
@@ -19028,7 +20643,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Beaverton, Oregon, United States",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1833471009/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "IT Director."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. IT Director."
   },
   {
     "company": "CorVel Corporation",
@@ -19043,7 +20658,7 @@ const STAFFING_CONTACTS = [
     "city_state": "",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/16652583354/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "IT Director."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. IT Director."
   },
   {
     "company": "Energy Coordinating Agency (ECA)",
@@ -19058,7 +20673,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Philadelphia, Pennsylvania",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/12009099/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Executive Director. No IT/Salesforce title exists at this 51\u2013200 person nonprofit."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Executive Director. No IT/Salesforce title exists at this 51–200 person nonprofit."
   },
   {
     "company": "Energy Coordinating Agency (ECA)",
@@ -19073,7 +20688,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Philadelphia, Pennsylvania",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1283868021/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "CFO \u2014 likely IT/Salesforce budget owner."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. CFO — likely IT/Salesforce budget owner."
   },
   {
     "company": "Energy Coordinating Agency (ECA)",
@@ -19088,7 +20703,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Philadelphia, Pennsylvania (HQ); local listed as United States",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1699352077/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "COO. No email in ZoomInfo."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. COO. No email in ZoomInfo."
   },
   {
     "company": "Expo Home Improvement",
@@ -19103,7 +20718,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Dallas, Texas",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1485107075/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "VP IT \u2014 only IT title on file. ZoomInfo flags this contact as already in Salesforce."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. VP IT — only IT title on file. ZoomInfo flags this contact as already in Salesforce."
   },
   {
     "company": "Expo Home Improvement",
@@ -19118,7 +20733,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Dallas, Texas",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/5040475811/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Talent Acquisitions Director."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Talent Acquisitions Director."
   },
   {
     "company": "Expo Home Improvement",
@@ -19133,7 +20748,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Dallas, Texas",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/12186677963/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Owner (ZoomInfo legal name: Dietzler Ventures)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Owner (ZoomInfo legal name: Dietzler Ventures)."
   },
   {
     "company": "FNBO (First National Bank of Omaha)",
@@ -19148,7 +20763,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Omaha, NE",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1852375655/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "IT Director. No CIO surfaced on the first results page (183 IT contacts; pagination stalled)."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. IT Director. No CIO surfaced on the first results page (183 IT contacts; pagination stalled)."
   },
   {
     "company": "FNBO (First National Bank of Omaha)",
@@ -19163,7 +20778,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Omaha, NE",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2783202270/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "IT Director."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. IT Director."
   },
   {
     "company": "FNBO (First National Bank of Omaha)",
@@ -19178,7 +20793,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Omaha, NE",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2049092735/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "IT Director & Service Manager."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. IT Director & Service Manager."
   },
   {
     "company": "Keystone Agency Partners",
@@ -19193,7 +20808,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Harrisonburg, Virginia",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/6417145006/contact-profile?profileId=6417145006",
     "pulled_from": "ZoomInfo",
-    "notes": "Head of IT / PMO \u2014 best Salesforce/IT hire-maker. ZoomInfo flags Likely to Engage. No CIO on file."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Head of IT / PMO — best Salesforce/IT hire-maker. ZoomInfo flags Likely to Engage. No CIO on file."
   },
   {
     "company": "Keystone Agency Partners",
@@ -19208,7 +20823,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Grand Rapids, Michigan",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/4081407178/contact-profile?profileId=4081407178",
     "pulled_from": "ZoomInfo",
-    "notes": "IT Senior Project Manager. No email in ZoomInfo."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. IT Senior Project Manager. No email in ZoomInfo."
   },
   {
     "company": "Keystone Agency Partners",
@@ -19223,7 +20838,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Hartford, Connecticut",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/2629432606/contact-profile?profileId=2629432606",
     "pulled_from": "ZoomInfo",
-    "notes": "CEO. ZoomInfo mobile is a +91 number that looks wrong, so left blank."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. CEO. ZoomInfo mobile is a +91 number that looks wrong, so left blank."
   },
   {
     "company": "MyComputerCareer",
@@ -19238,7 +20853,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Raleigh, North Carolina",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1239383866/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "CIO \u2014 primary Salesforce/IT hiring decision-maker. Most other IT titles at this school are instructors."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. CIO — primary Salesforce/IT hiring decision-maker. Most other IT titles at this school are instructors."
   },
   {
     "company": "MyComputerCareer",
@@ -19253,7 +20868,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Raleigh, North Carolina",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/-2042004823/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "HR Director. No email in ZoomInfo."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. HR Director. No email in ZoomInfo."
   },
   {
     "company": "MyComputerCareer",
@@ -19268,7 +20883,7 @@ const STAFFING_CONTACTS = [
     "city_state": "Raleigh, North Carolina",
     "zoominfo_url": "https://app.zoominfo.com/#/apps/profile/person/1295438014/contact-profile",
     "pulled_from": "ZoomInfo",
-    "notes": "Founder & CEO."
+    "notes": "Earlier lead, no longer in the current US Staffing Leads list. Founder & CEO."
   }
 ];
 
