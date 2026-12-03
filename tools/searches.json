@@ -1,0 +1,37 @@
+{
+ "_note": "Every LinkedIn search a refresh runs. Base URL: https://www.linkedin.com/jobs/search/?f_TPR=r2592000&sortBy=DD&<query>&<geo>. Page with &start=25,50,... until a page returns 0 cards. Geos: IN=location=India&geoId=102713980, US=location=United%20States&geoId=103644278, UK=location=United%20Kingdom&geoId=101165590.",
+ "salesforce_keyword": [
+  ["persistent","keywords=Salesforce&f_C=5034",["IN","US"]],
+  ["birlasoft","keywords=Salesforce&f_C=4661",["IN","US"]],
+  ["acuity","keywords=Salesforce&f_C=30242966",["IN"]],
+  ["ciklum","keywords=Salesforce&f_C=9183",["IN","US","UK"]],
+  ["randstad","keywords=Salesforce&f_C=2327",["IN"]],
+  ["tachyon","keywords=Salesforce&f_C=2604933",["US","IN"]],
+  ["liberty","keywords=Salesforce&f_C=40956",["US"]],
+  ["infovision","keywords=Salesforce&f_C=282692",["US","IN"]],
+  ["lloyds","keywords=Salesforce&f_C=1565913",["UK","US","IN"]],
+  ["copeland","keywords=Salesforce&f_C=92634982",["US","IN"]],
+  ["orsnasco","keywords=Salesforce&f_C=861425",["US"]],
+  ["zinnia","keywords=Salesforce&f_C=87226390",["US"]],
+  ["marlabs","keywords=Salesforce&f_C=11350",["US","IN"]],
+  ["carrier","keywords=Salesforce%20OR%20ServiceMax%20OR%20CPQ&f_C=12991711",["IN"]],
+  ["merkle","keywords=Salesforce%20OR%20SFDC%20OR%20%22Marketing%20Cloud%22&f_C=7947",["IN"]]
+ ],
+ "all_roles": [
+  ["persistent","f_C=5034",["IN","US"]],["ciklum","f_C=9183",["US","IN","UK"]],["tachyon","f_C=2604933",["US","IN"]],
+  ["infovision","f_C=282692",["US","IN"]],["acuity","f_C=30242966",["IN"]],["copeland","f_C=92634982",["US","IN"]],
+  ["copeland-USIT","keywords=software%20OR%20developer%20OR%20data%20OR%20cloud%20OR%20IT&f_C=92634982",["US"]],
+  ["zinnia","f_C=87226390",["US"]],["lloyds","f_C=1565913",["UK"]],["orsnasco","f_C=861425",["US"]],["marlabs","f_C=11350",["US"]]
+ ],
+ "staffing_leads_us": [
+  ["entry","keywords=%22salesforce%20administrator%22&f_E=2"],
+  ["junior","keywords=junior%20salesforce%20administrator"],
+  ["assoc","keywords=associate%20salesforce%20administrator"],
+  ["admin","keywords=%22salesforce%20admin%22"]
+ ],
+ "ziprecruiter": [
+  "https://www.ziprecruiter.com/jobs-search?search=junior+salesforce+administrator&location=United+States&days=30 (pages 1-2)",
+  "https://www.ziprecruiter.com/jobs-search?search=salesforce+administrator&location=United+States&days=30 (pages 1-3)",
+  "https://www.ziprecruiter.com/jobs-search?search=associate+salesforce+administrator&location=United+States&days=30 (page 1)"
+ ]
+}
