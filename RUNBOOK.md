@@ -174,3 +174,33 @@ Indeed still not scanned. Contacts tab still the 2026-09-16 pull.
 Parsing note: some titles and company names contain `|`, which is also the
 column separator. Rows with more than six fields are re-split around the
 known tracked-company name.
+
+## Scheduled refresh (every 2 days)
+
+A scheduled task on Raghu's account runs this every second day. It needs
+Raghu's laptop awake with Chrome open and signed in to LinkedIn and GitHub. If
+Chrome is unreachable it stops and says so — it never publishes a partial scan.
+
+The steps it follows, using the files in `tools/`:
+
+1. Clone the repo (read-only is fine). Read this file.
+2. In Chrome, open a LinkedIn jobs tab, install `tools/harvest.js`, clear
+   `radar`, and run every search in `tools/searches.json`, paging each until a
+   page returns 0 cards. Then the ZipRecruiter searches with the `zg` harvester.
+3. Copy the rows out (textarea on `linkedin.com/robots.txt`, select all, copy)
+   and commit them through GitHub's web editor as
+   `scans/linkedin-YYYY-MM-DD.txt` and `scans/staffing-ziprecruiter-YYYY-MM-DD.txt`.
+4. Pull, then run
+   `python3 tools/build_hits.py DATE scans/linkedin-DATE.txt hits.json` and
+   `python3 tools/build_leads.py DATE scans/linkedin-DATE.txt scans/staffing-ziprecruiter-DATE.txt leads.json`.
+5. For any company `build_leads.py` lists as NEEDS SIZE CHECK: ZoomInfo free
+   company search. Add it to `tools/company_sizes.json` — under `sizes` if it
+   is a direct employer, under `excluded` if it is an agency, IT-services firm,
+   government body or over 5,000 staff. Re-run step 4.
+6. For lead companies with no contacts (`splice.py` prints them), ZoomInfo free
+   contact search, 1–3 IT / Salesforce / revenue-ops leaders each, written to a
+   TSV of company, name, title. **Never redeem or enrich — those spend credits.**
+7. `python3 tools/splice.py DATE hits.json leads.json contacts.tsv`, render the
+   page with Playwright, check both tabs and the banner, then upload
+   `index.html`, `config.json` and `tools/company_sizes.json` through GitHub's
+   upload page and confirm the live site shows the new date.
