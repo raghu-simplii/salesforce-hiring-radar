@@ -86,7 +86,11 @@
   "Waterford.org": 340,
   "WillScot": 4700,
   "Wolverine Worldwide": 3050,
-  "4As": 121
+  "4As": 121,
+  "Benefits All In": 164,
+  "JVS - Bay Area": 62,
+  "MCM WORLDWIDE": 1000,
+  "Taboola": 2000
  },
  "name_fixes": {
   "Robinson   Henry, P.C.": "Robinson & Henry, P.C.",
@@ -142,7 +146,11 @@
    "STAND 8",
    "Envision LLC.",
    "MSYS Inc.",
-   "Stealth Solutions, Inc."
+   "Stealth Solutions, Inc.",
+   "Aptonet",
+   "ComTec",
+   "RICEFW Technologies Inc",
+   "Kelly Science, Engineering, Technology   Telecom"
   ],
   "over_5000_employees": [
    "Associa",
@@ -168,7 +176,8 @@
    "RBC",
    "Georgia-Pacific LLC",
    "LG Electronics North America",
-   "Arizona State University"
+   "Arizona State University",
+   "Medpace"
   ],
   "government": [
    "Smithsonian Institution",
@@ -179,7 +188,9 @@
   ],
   "ambiguous_in_zoominfo": [
    "Haystack",
-   "First Bank   Trust"
+   "First Bank   Trust",
+   "Cynet Security",
+   "Galent"
   ]
  }
 }

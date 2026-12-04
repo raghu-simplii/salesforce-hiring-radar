@@ -67,7 +67,7 @@ for r in byid.values():
     d,conf=age_to_date(r['age'])
     if d is None:
         nodate+=1
-        known=[(abs(int(k)-int(r['jid'])),v['age']) for k,v in byid.items() if v['age']]
+        known=[(abs(int(k)-int(r['jid'])),v['age']) for k,v in byid.items() if v['age'] and not v['age'].startswith('(')]
         d,_=age_to_date(min(known)[1]); conf='medium'; r['age']='(not shown; dated from the nearest listing ID)'
     loc=r['loc'] or GEO[r['geo']]
     if GEO[r['geo']] not in loc and r['geo']=='IN': loc=loc+', India'
