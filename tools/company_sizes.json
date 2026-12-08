@@ -90,14 +90,31 @@
   "Benefits All In": 164,
   "JVS - Bay Area": 62,
   "MCM WORLDWIDE": 1000,
-  "Taboola": 2000
+  "Taboola": 2000,
+  "Cardone Training Technologies, Inc.": 249,
+  "Core Health   Fitness": 377,
+  "Formerra": 246,
+  "IES Abroad": 431,
+  "ISMIE Mutual Insurance Company": 232,
+  "New Horizon Academy": 2027,
+  "PEI-Genesis": 373,
+  "Vitra Health": 200,
+  "Samuel Merritt University": null,
+  "Bryant   Stratton College": 946,
+  "Cleveland State University": 2825,
+  "Tarleton State University": 400,
+  "DDN": 1000,
+  "KYOCERA Document Solutions America, Inc.": 1000,
+  "Radiology Partners": 5000
  },
  "name_fixes": {
   "Robinson   Henry, P.C.": "Robinson & Henry, P.C.",
   "Marcus   Millichap": "Marcus & Millichap",
   "Liaison": "Liaison International",
   "Charlie Health Engineering, Product   Design": "Charlie Health",
-  "Industrial Electric Mfg. (IEM)": "Industrial Electric Mfg. (IEM)"
+  "Industrial Electric Mfg. (IEM)": "Industrial Electric Mfg. (IEM)",
+  "Core Health   Fitness": "Core Health & Fitness",
+  "Bryant   Stratton College": "Bryant & Stratton College"
  },
  "_note": "Employee counts from ZoomInfo free company search. null = hiring directly but size not confirmed. Add new companies here before running build_leads.py.",
  "excluded": {
@@ -150,7 +167,23 @@
    "Aptonet",
    "ComTec",
    "RICEFW Technologies Inc",
-   "Kelly Science, Engineering, Technology   Telecom"
+   "Kelly Science, Engineering, Technology   Telecom",
+   "Allied Consultants, Inc.",
+   "Ampstek",
+   "Atlas Search",
+   "Clarity Partners",
+   "Cognizant",
+   "CRM Force",
+   "GSPANN Technologies, Inc",
+   "Ledgent Technology",
+   "Movate",
+   "On-Demand Group",
+   "Robert Half",
+   "Stand8 Technology Consulting",
+   "Talent Groups",
+   "Talent Harbor",
+   "Task Impetus Inc.",
+   "EITACIES Inc."
   ],
   "over_5000_employees": [
    "Associa",
@@ -177,20 +210,46 @@
    "Georgia-Pacific LLC",
    "LG Electronics North America",
    "Arizona State University",
-   "Medpace"
+   "Medpace",
+   "Booz Allen Hamilton",
+   "Cencora",
+   "Fresenius Medical Care",
+   "JPMorganChase",
+   "Kaiser Permanente",
+   "Leidos",
+   "STERIS",
+   "SS C Technologies",
+   "Sysco",
+   "Trimble Inc.",
+   "Wintrust Financial Corporation",
+   "Western   Southern Financial Group",
+   "Goodwill of Central and Northern Arizona",
+   "Oklahoma State University",
+   "Northeastern University"
   ],
   "government": [
    "Smithsonian Institution",
    "Texas Comptroller of Public Accounts",
    "Dallas College",
    "City of Houston",
-   "Virginia Department of Human Resource Management"
+   "Virginia Department of Human Resource Management",
+   "Texas Health and Human Services"
   ],
   "ambiguous_in_zoominfo": [
    "Haystack",
    "First Bank   Trust",
    "Cynet Security",
-   "Galent"
+   "Galent",
+   "CFS",
+   "Cadence",
+   "CITI Program",
+   "WCTC Corporate Training Center",
+   "Carmeuse",
+   "TDK Corporation of America",
+   "RS",
+   "RS Americas",
+   "Confidential Employer",
+   "Salesforce Administrator"
   ]
  }
 }
