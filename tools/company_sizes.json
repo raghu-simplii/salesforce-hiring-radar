@@ -105,7 +105,20 @@
   "Tarleton State University": 400,
   "DDN": 1000,
   "KYOCERA Document Solutions America, Inc.": 1000,
-  "Radiology Partners": 5000
+  "Radiology Partners": 5000,
+  "American Fidelity": 2000,
+  "Batteries Plus": 2500,
+  "EverCommerce": 1800,
+  "Jewish Community Center of San Francisco": 469,
+  "JLG Industries": 3000,
+  "NAVEX": 1300,
+  "Osaic": 3104,
+  "Park Place Technologies": 3000,
+  "Payactiv": 300,
+  "Voltyx": 313,
+  "Waste Harmonics Keter": 160,
+  "MRO": 3000,
+  "SeaWorld Parks   Entertainment": 3200
  },
  "name_fixes": {
   "Robinson   Henry, P.C.": "Robinson & Henry, P.C.",
@@ -183,7 +196,20 @@
    "Talent Groups",
    "Talent Harbor",
    "Task Impetus Inc.",
-   "EITACIES Inc."
+   "EITACIES Inc.",
+   "Centroid Systems",
+   "Centroid Systems, Inc.",
+   "Conexus Solutions, Inc.",
+   "Connvertex Technologies, Inc.",
+   "DeepSearch Staffing Partners",
+   "Engage Technologies Corporation",
+   "Indotronix Avani Group",
+   "Jobgether",
+   "OSI Digital",
+   "Qualis1 Inc.",
+   "Tata Consultancy Services",
+   "Tenth Revolution Group",
+   "The Panther Group"
   ],
   "over_5000_employees": [
    "Associa",
@@ -225,7 +251,12 @@
    "Western   Southern Financial Group",
    "Goodwill of Central and Northern Arizona",
    "Oklahoma State University",
-   "Northeastern University"
+   "Northeastern University",
+   "Donaldson",
+   "FMC Corporation",
+   "Endress+Hauser Group",
+   "IBM",
+   "Children's Hospital of Philadelphia"
   ],
   "government": [
    "Smithsonian Institution",
@@ -233,7 +264,10 @@
    "Dallas College",
    "City of Houston",
    "Virginia Department of Human Resource Management",
-   "Texas Health and Human Services"
+   "Texas Health and Human Services",
+   "University of Colorado Boulder",
+   "University of Michigan",
+   "University of Michigan Information and Technology Services"
   ],
   "ambiguous_in_zoominfo": [
    "Haystack",
@@ -249,7 +283,12 @@
    "RS",
    "RS Americas",
    "Confidential Employer",
-   "Salesforce Administrator"
+   "Salesforce Administrator",
+   "Alliance of Crop, Soil and Environmental Science Societies (ACSESS)",
+   "DK Law - Injury, Accident, and More",
+   "FormativGroup",
+   "Move Concierge",
+   "Strive Solutions"
   ]
  }
 }
