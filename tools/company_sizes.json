@@ -118,7 +118,8 @@
   "Voltyx": 313,
   "Waste Harmonics Keter": 160,
   "MRO": 3000,
-  "SeaWorld Parks   Entertainment": 3200
+  "SeaWorld Parks   Entertainment": 3200,
+  "Cypress North": 29
  },
  "name_fixes": {
   "Robinson   Henry, P.C.": "Robinson & Henry, P.C.",
@@ -209,7 +210,9 @@
    "Qualis1 Inc.",
    "Tata Consultancy Services",
    "Tenth Revolution Group",
-   "The Panther Group"
+   "The Panther Group",
+   "Remote Hunter",
+   "iMatch Technical Services"
   ],
   "over_5000_employees": [
    "Associa",
@@ -256,7 +259,8 @@
    "FMC Corporation",
    "Endress+Hauser Group",
    "IBM",
-   "Children's Hospital of Philadelphia"
+   "Children's Hospital of Philadelphia",
+   "Keurig Dr Pepper Inc."
   ],
   "government": [
    "Smithsonian Institution",
@@ -288,7 +292,8 @@
    "DK Law - Injury, Accident, and More",
    "FormativGroup",
    "Move Concierge",
-   "Strive Solutions"
+   "Strive Solutions",
+   "Navari"
   ]
  }
 }
