@@ -119,7 +119,24 @@
   "Waste Harmonics Keter": 160,
   "MRO": 3000,
   "SeaWorld Parks   Entertainment": 3200,
-  "Cypress North": 29
+  "Cypress North": 29,
+  "Antillean Marine Shipping Corporation": 96,
+  "Aspen Technology": 1187,
+  "BELAY": 1200,
+  "BELAY - Corporate": 1200,
+  "Barracuda": 2429,
+  "Daxko": 800,
+  "Fireblocks": 919,
+  "Frederik Meijer Gardens   Sculpture Park": 145,
+  "Jensen Infrastructure": 1010,
+  "Lawelawe Defense Inc.": 24,
+  "Lifeway Christian Resources": 4802,
+  "Mariner Finance": 1322,
+  "Owl Cyber Defense": 223,
+  "Shamrock Trading Corporation": 2000,
+  "Strategex": 32,
+  "OTR Solutions": 336,
+  "Univera Healthcare": 538
  },
  "name_fixes": {
   "Robinson   Henry, P.C.": "Robinson & Henry, P.C.",
@@ -212,7 +229,17 @@
    "Tenth Revolution Group",
    "The Panther Group",
    "Remote Hunter",
-   "iMatch Technical Services"
+   "iMatch Technical Services",
+   "Creative Circle",
+   "CrossCountry Consulting",
+   "Dahl Consulting",
+   "Nava",
+   "LTM",
+   "Lorven Technologies, Inc.",
+   "Maxima Technologies, LLC",
+   "Mphasis Silverline",
+   "NexTurn",
+   "Tekgence Inc"
   ],
   "over_5000_employees": [
    "Associa",
@@ -260,7 +287,11 @@
    "Endress+Hauser Group",
    "IBM",
    "Children's Hospital of Philadelphia",
-   "Keurig Dr Pepper Inc."
+   "Keurig Dr Pepper Inc.",
+   "FedEx Freight",
+   "KeyBank",
+   "TD",
+   "University of Kentucky"
   ],
   "government": [
    "Smithsonian Institution",
@@ -271,7 +302,10 @@
    "Texas Health and Human Services",
    "University of Colorado Boulder",
    "University of Michigan",
-   "University of Michigan Information and Technology Services"
+   "University of Michigan Information and Technology Services",
+   "Koniag Government Services",
+   "Minnesota IT Services",
+   "Oklahoma State University Institute of Technology - Okmulgee"
   ],
   "ambiguous_in_zoominfo": [
    "Haystack",
@@ -293,7 +327,12 @@
    "FormativGroup",
    "Move Concierge",
    "Strive Solutions",
-   "Navari"
+   "Navari",
+   "Dunham",
+   "Excellus BCBS",
+   "Jackson",
+   "Radix",
+   "TaskVerse"
   ]
  }
 }
