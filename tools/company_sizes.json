@@ -136,7 +136,11 @@
   "Shamrock Trading Corporation": 2000,
   "Strategex": 32,
   "OTR Solutions": 336,
-  "Univera Healthcare": 538
+  "Univera Healthcare": 538,
+  "Barracuda Networks Inc.": 2429,
+  "Crunch Fitness Corporate": 5000,
+  "Hercules Industries": 676,
+  "Teton Science Schools": 241
  },
  "name_fixes": {
   "Robinson   Henry, P.C.": "Robinson & Henry, P.C.",
@@ -239,7 +243,15 @@
    "Maxima Technologies, LLC",
    "Mphasis Silverline",
    "NexTurn",
-   "Tekgence Inc"
+   "Tekgence Inc",
+   "InfoDyne Solutions, LLC",
+   "Kavi Software Technologies Private Limited",
+   "LS Solutions",
+   "Technogen, Inc.",
+   "Vertex Computer Systems",
+   "Digital Technology Solutions",
+   "Torus",
+   "@Orchard"
   ],
   "over_5000_employees": [
    "Associa",
@@ -291,7 +303,10 @@
    "FedEx Freight",
    "KeyBank",
    "TD",
-   "University of Kentucky"
+   "University of Kentucky",
+   "BNSF Railway",
+   "BrightView Landscapes",
+   "Daikin Comfort"
   ],
   "government": [
    "Smithsonian Institution",
