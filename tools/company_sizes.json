@@ -140,7 +140,14 @@
   "Barracuda Networks Inc.": 2429,
   "Crunch Fitness Corporate": 5000,
   "Hercules Industries": 676,
-  "Teton Science Schools": 241
+  "Teton Science Schools": 241,
+  "Absorb Software": 610,
+  "Cyera": 1500,
+  "Lifetime Benefit Solutions, Inc.": 331,
+  "LiveU": 466,
+  "SHRM": 522,
+  "STEPHEN SILLER TUNNEL TO TOWERS FOUNDATION": 283,
+  "Verse Medical": 195
  },
  "name_fixes": {
   "Robinson   Henry, P.C.": "Robinson & Henry, P.C.",
@@ -251,7 +258,13 @@
    "Vertex Computer Systems",
    "Digital Technology Solutions",
    "Torus",
-   "@Orchard"
+   "@Orchard",
+   "Asterism IT Solutions",
+   "Elite Workforce Inc",
+   "Motion Recruitment",
+   "OP Consulting Group LLC",
+   "The Fountain Group",
+   "Tranzeal Incorporated"
   ],
   "over_5000_employees": [
    "Associa",
@@ -306,7 +319,9 @@
    "University of Kentucky",
    "BNSF Railway",
    "BrightView Landscapes",
-   "Daikin Comfort"
+   "Daikin Comfort",
+   "George Mason University - College of Visual and Performing Arts (Mason Arts)",
+   "Indiana University Health"
   ],
   "government": [
    "Smithsonian Institution",
@@ -347,7 +362,12 @@
    "Excellus BCBS",
    "Jackson",
    "Radix",
-   "TaskVerse"
+   "TaskVerse",
+   "Crunch Fitness",
+   "Denver Broncos Football Club",
+   "Ecclesiastes Inc",
+   "Salesforce Sales Enablement Analyst",
+   "Society of Actuaries"
   ]
  }
 }
