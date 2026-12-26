@@ -147,7 +147,16 @@
   "LiveU": 466,
   "SHRM": 522,
   "STEPHEN SILLER TUNNEL TO TOWERS FOUNDATION": 283,
-  "Verse Medical": 195
+  "Verse Medical": 195,
+  "84.51˚": 1304,
+  "Doble Engineering": 400,
+  "Holmes Murphy": 1400,
+  "Orrstown Bank": 627,
+  "Our Daily Bread Ministries": 39,
+  "RxSight, Inc.": 461,
+  "Soleo Health": 600,
+  "Tunnel to Towers Foundation": 283,
+  "Zekelman Industries": 2300
  },
  "name_fixes": {
   "Robinson   Henry, P.C.": "Robinson & Henry, P.C.",
@@ -264,7 +273,22 @@
    "Motion Recruitment",
    "OP Consulting Group LLC",
    "The Fountain Group",
-   "Tranzeal Incorporated"
+   "Tranzeal Incorporated",
+   "American Unit, Inc",
+   "Aroha Technologies, Inc",
+   "CoreSphere, LLC",
+   "Digital Technology International",
+   "Donato Technologies Inc",
+   "Enterprise Solutions Inc.",
+   "Extend Information Systems Inc.",
+   "GSK Solutions Inc.",
+   "Galaxy i Technologies, Inc.",
+   "Headway Tek Inc",
+   "Intellibee Inc",
+   "Mindlance",
+   "Optimatum Solutions LLC",
+   "Reqroute, Inc",
+   "Stellar Professionals LLC"
   ],
   "over_5000_employees": [
    "Associa",
@@ -321,7 +345,8 @@
    "BrightView Landscapes",
    "Daikin Comfort",
    "George Mason University - College of Visual and Performing Arts (Mason Arts)",
-   "Indiana University Health"
+   "Indiana University Health",
+   "Regions Bank"
   ],
   "government": [
    "Smithsonian Institution",
@@ -367,7 +392,15 @@
    "Denver Broncos Football Club",
    "Ecclesiastes Inc",
    "Salesforce Sales Enablement Analyst",
-   "Society of Actuaries"
+   "Society of Actuaries",
+   "Cerner Technologies",
+   "Elevate",
+   "Maven Companies",
+   "Maven Companies Inc.",
+   "Slipstream Life Sciences",
+   "Soni",
+   "Associate Salesforce Administrator",
+   "Salesforce CRM, Marketing Cloud, and Data Cloud Administrator"
   ]
  }
 }
