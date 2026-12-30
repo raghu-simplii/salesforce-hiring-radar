@@ -158,7 +158,8 @@
   "Tunnel to Towers Foundation": 283,
   "Zekelman Industries": 2300,
   "The RealReal": 3140,
-  "Xclusive homes Realty": 16
+  "Xclusive homes Realty": 16,
+  "The Jewish Community Center of Greater Baltimore": 356
  },
  "name_fixes": {
   "Robinson   Henry, P.C.": "Robinson & Henry, P.C.",
@@ -290,7 +291,15 @@
    "Mindlance",
    "Optimatum Solutions LLC",
    "Reqroute, Inc",
-   "Stellar Professionals LLC"
+   "Stellar Professionals LLC",
+   "ApTask",
+   "Ateeca Inc",
+   "Codebase Inc",
+   "Donato Technologies, Inc",
+   "MeeBoss",
+   "Morph Enterprise",
+   "PROLIM Global Corporation",
+   "VivSoft Technologies"
   ],
   "over_5000_employees": [
    "Associa",
@@ -348,7 +357,8 @@
    "Daikin Comfort",
    "George Mason University - College of Visual and Performing Arts (Mason Arts)",
    "Indiana University Health",
-   "Regions Bank"
+   "Regions Bank",
+   "HTC Global Services"
   ],
   "government": [
    "Smithsonian Institution",
