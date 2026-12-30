@@ -1,397 +1,423 @@
 {
-  "keyword": "Salesforce",
-  "end_date": "2026-12-29",
-  "windows_days": [
-    1,
-    3,
-    7,
-    14,
-    30
-  ],
-  "default_window_days": 30,
-  "companies": [
-    {
-      "name": "Persistent Systems",
-      "short": "Persistent",
-      "aliases": [],
-      "linkedin": "https://www.linkedin.com/company/persistent-systems",
-      "keyword": "Salesforce",
-      "location": null,
-      "salesforce": true,
-      "non_salesforce": true,
-      "careers": "https://careers.persistent.com/",
-      "website": "https://www.persistent.com",
-      "key": "persistent-systems"
-    },
-    {
-      "name": "Acuity Analytics",
-      "short": "Acuity",
-      "aliases": [
-        "Acuity Knowledge Partners"
-      ],
-      "linkedin": "https://www.linkedin.com/company/acuityanalytics",
-      "keyword": "IT",
-      "keyword_note": "IT / software engineering only — full stack, Salesforce, .NET, UI, C/C++, data engineering, QA/SDET, architects. No analyst or business roles.",
-      "role_include_examples": [
-        "full stack",
-        "Salesforce",
-        ".NET",
-        "developer",
-        "engineer (software)",
-        "architect",
-        "programmer",
-        "UI",
-        "QA",
-        "SDET",
-        "DevOps",
-        "Snowflake",
-        "ETL"
-      ],
-      "role_exclude": [
-        "analyst",
-        "business operations",
-        "fund accounting",
-        "credit",
-        "investment banking",
-        "loan operations",
-        "equity research",
-        "quant research",
-        "IFRS",
-        "compliance",
-        "petroleum",
-        "survey",
-        "presales",
-        "executive assistant",
-        "legal",
-        "cosec"
-      ],
-      "location": "India",
-      "salesforce": true,
-      "non_salesforce": true,
-      "careers": "https://www.acuitykp.com/careers/",
-      "website": "https://www.acuitykp.com",
-      "key": "acuity-analytics"
-    },
-    {
-      "name": "Ciklum",
-      "short": "Ciklum",
-      "aliases": [],
-      "linkedin": "https://www.linkedin.com/company/ciklum",
-      "keyword": "IT",
-      "keyword_note": "IT / software only. US / UK / India.",
-      "locations": [
-        "United States",
-        "United Kingdom",
-        "India"
-      ],
-      "salesforce": true,
-      "non_salesforce": true,
-      "careers": "https://www.ciklum.com/careers",
-      "website": "https://www.ciklum.com",
-      "key": "ciklum"
-    },
-    {
-      "name": "Carrier",
-      "short": "Carrier",
-      "aliases": [
-        "Carrier Corporation",
-        "Carrier Global"
-      ],
-      "linkedin": "https://www.linkedin.com/company/carrier",
-      "keyword": "Salesforce ecosystem",
-      "keywords": [
-        "Salesforce",
-        "Service Cloud",
-        "Sales Cloud",
-        "Experience Cloud",
-        "Marketing Cloud",
-        "CPQ",
-        "Revenue Cloud",
-        "Agentforce",
-        "ServiceMax",
-        "SFDC",
-        "Service Max",
-        "Field Service"
-      ],
-      "location": "India",
-      "keyword_note": "Salesforce ecosystem including ServiceMax, Service Cloud, CPQ, Agentforce",
-      "salesforce": true,
-      "non_salesforce": false,
-      "careers": "https://careers.carrier.com/",
-      "website": "https://www.carrier.com",
-      "key": "carrier"
-    },
-    {
-      "name": "Randstad",
-      "short": "Randstad",
-      "aliases": [
-        "Randstad GDC",
-        "Randstad India",
-        "Randstad Sourceright"
-      ],
-      "linkedin": "https://www.linkedin.com/company/randstad",
-      "keyword": "Salesforce",
-      "location": "Bangalore",
-      "location_note": "Bangalore GDC only",
-      "keyword_note": "Salesforce only",
-      "salesforce": true,
-      "non_salesforce": false,
-      "careers": "https://www.randstad.in/jobs/",
-      "website": "https://www.randstad.in",
-      "key": "randstad"
-    },
-    {
-      "name": "Merkle",
-      "short": "Merkle",
-      "aliases": [
-        "Merkle Dentsu",
-        "Merkle Inc",
-        "Merkle India",
-        "dentsu Merkle"
-      ],
-      "linkedin": "https://www.linkedin.com/company/merkleinc",
-      "keyword": "Salesforce",
-      "keywords": [
-        "Salesforce",
-        "SFDC",
-        "Marketing Cloud",
-        "Data Cloud",
-        "Commerce Cloud",
-        "Sales Cloud",
-        "Service Cloud",
-        "Experience Cloud",
-        "Agentforce",
-        "MC Connect",
-        "Personalization"
-      ],
-      "location": "India",
-      "keyword_note": "Salesforce hiring or employee posts declaring Salesforce hiring. India only.",
-      "location_note": "India only",
-      "salesforce": true,
-      "non_salesforce": false,
-      "careers": "https://www.merkle.com/en/careers.html",
-      "website": "https://www.merkle.com",
-      "key": "merkle"
-    },
-    {
-      "name": "Tachyon Technologies",
-      "short": "Tachyon",
-      "aliases": [
-        "Tachyon"
-      ],
-      "linkedin": "https://www.linkedin.com/company/tachyon-technologies-inc",
-      "keyword": "Salesforce+other",
-      "keyword_note": "Salesforce plus official non-Salesforce careers. Do not invent 404'd WordPress Salesforce slugs; use live /wp-json/wp/v2/job plus employee posts.",
-      "location": null,
-      "locations": [
-        "United States",
-        "India"
-      ],
-      "salesforce": true,
-      "non_salesforce": true,
-      "careers": "https://www.tachyontech.com/careers/",
-      "website": "https://www.tachyontech.com",
-      "key": "tachyon-technologies"
-    },
-    {
-      "name": "Liberty Personnel Services",
-      "short": "Liberty",
-      "aliases": [
-        "Liberty Jobs",
-        "Liberty Personal Services",
-        "Liberty Personnel"
-      ],
-      "linkedin": "https://www.linkedin.com/company/liberty-personnel-services-inc",
-      "keyword": "Salesforce",
-      "keyword_note": "Staffing firm. Include Salesforce / SFDC roles they are hiring for (client or internal). Flag as agency listings.",
-      "location": "United States",
-      "salesforce": true,
-      "non_salesforce": false,
-      "careers": "https://libertyjobs.com/",
-      "website": "https://libertyjobs.com",
-      "key": "liberty-personnel-services"
-    },
-    {
-      "name": "InfoVision",
-      "short": "InfoVision",
-      "aliases": [
-        "InfoVision Inc",
-        "Infovision"
-      ],
-      "linkedin": "https://www.linkedin.com/company/infovision",
-      "keyword": "Salesforce+other",
-      "keyword_note": "Salesforce plus official non-Salesforce careers. US and India.",
-      "locations": [
-        "United States",
-        "India"
-      ],
-      "salesforce": true,
-      "non_salesforce": true,
-      "careers": "https://www.infovision.com/careers/",
-      "website": "https://www.infovision.com",
-      "key": "infovision"
-    },
-    {
-      "name": "Lloyd's List Intelligence",
-      "short": "Lloyd List",
-      "aliases": [
-        "Lloyd List",
-        "Lloyd's List",
-        "Lloyd's List Intelligence",
-        "Lloyds List"
-      ],
-      "linkedin": "https://www.linkedin.com/company/lloyds-list-intelligence",
-      "keyword": "Salesforce+other",
-      "keyword_note": "Salesforce plus official careers. Maritime intelligence, London / global.",
-      "locations": [
-        "United Kingdom",
-        "United States",
-        "India"
-      ],
-      "salesforce": true,
-      "non_salesforce": true,
-      "careers": "https://careers.lloydslistintelligence.com/",
-      "website": "https://www.lloydslistintelligence.com",
-      "key": "lloyds-list-intelligence"
-    },
-    {
-      "name": "Copeland",
-      "short": "Copeland",
-      "aliases": [
-        "Copeland LP",
-        "Coplan"
-      ],
-      "linkedin": "https://www.linkedin.com/company/copeland",
-      "keyword": "Salesforce+other",
-      "locations": [
-        "United States",
-        "India"
-      ],
-      "salesforce": true,
-      "non_salesforce": true,
-      "careers": "https://www.copeland.com/en-us/careers",
-      "website": "https://www.copeland.com",
-      "key": "copeland"
-    },
-    {
-      "name": "ORS Nasco",
-      "short": "ORS Nasco",
-      "aliases": [
-        "ORSNasco",
-        "Ors Nasco"
-      ],
-      "linkedin": "https://www.linkedin.com/company/ors-nasco",
-      "keyword": "Salesforce+other",
-      "location": "United States",
-      "salesforce": true,
-      "non_salesforce": true,
-      "careers": "https://www.orsnasco.com/",
-      "website": "https://www.orsnasco.com",
-      "key": "ors-nasco"
-    },
-    {
-      "name": "Zinnia",
-      "short": "Zinnia",
-      "aliases": [
-        "SE2",
-        "Zinnia Insurance",
-        "zinniatm"
-      ],
-      "linkedin": "https://www.linkedin.com/company/zinniatm",
-      "keyword": "Salesforce+other",
-      "location": "United States",
-      "salesforce": true,
-      "non_salesforce": true,
-      "careers": "https://www.zinnia.com/careers",
-      "website": "https://www.zinnia.com",
-      "key": "zinnia"
-    },
-    {
-      "name": "Syfter",
-      "short": "Syfter",
-      "aliases": [
-        "The Syfter Group"
-      ],
-      "linkedin": "https://www.linkedin.com/company/syfter",
-      "keyword": "Salesforce",
-      "keyword_note": "Staffing firm. Salesforce roles they post.",
-      "location": "United States",
-      "salesforce": true,
-      "non_salesforce": false,
-      "careers": "https://syfter.com/",
-      "website": "https://syfter.com",
-      "key": "syfter"
-    },
-    {
-      "name": "Mouri Tech",
-      "short": "Mouri Tech",
-      "aliases": [
-        "MOURI Tech",
-        "Mouritech"
-      ],
-      "linkedin": "https://www.linkedin.com/company/mouri-tech",
-      "keyword": "Salesforce",
-      "locations": [
-        "United States",
-        "India"
-      ],
-      "salesforce": true,
-      "non_salesforce": false,
-      "careers": "https://www.mouritech.com/careers/",
-      "website": "https://www.mouritech.com",
-      "key": "mouri-tech"
-    },
-    {
-      "name": "Marlabs",
-      "short": "Marlabs",
-      "aliases": [
-        "Marlabs Inc"
-      ],
-      "linkedin": "https://www.linkedin.com/company/marlabs",
-      "keyword": "Salesforce",
-      "locations": [
-        "United States",
-        "India"
-      ],
-      "salesforce": true,
-      "non_salesforce": false,
-      "careers": "https://www.marlabs.com/career",
-      "website": "https://www.marlabs.com",
-      "key": "marlabs"
-    },
-    {
-      "name": "Birlasoft",
-      "short": "Birlasoft",
-      "aliases": [
-        "Birla Soft"
-      ],
-      "linkedin": "https://www.linkedin.com/company/birlasoft",
-      "keyword": "Salesforce",
-      "locations": [
-        "United States",
-        "India"
-      ],
-      "salesforce": true,
-      "non_salesforce": false,
-      "careers": "https://www.birlasoft.com/company/careers",
-      "website": "https://www.birlasoft.com",
-      "key": "birlasoft"
-    }
-  ],
-  "staffing_leads": {
-    "enabled": true,
-    "tab": "US Staffing Leads",
-    "geo": "US",
-    "company_size_prefer": 2000,
-    "company_size_cap": 5000,
-    "roles": "junior / admin-level Salesforce",
-    "sources": [
-      "linkedin",
-      "indeed",
-      "ziprecruiter"
-    ]
+ "keyword": "Salesforce",
+ "end_date": "2026-12-29",
+ "windows_days": [
+  1,
+  3,
+  7,
+  14,
+  30
+ ],
+ "default_window_days": 30,
+ "companies": [
+  {
+   "name": "Persistent Systems",
+   "short": "Persistent",
+   "aliases": [],
+   "linkedin": "https://www.linkedin.com/company/persistent-systems",
+   "keyword": "Salesforce",
+   "location": null,
+   "salesforce": true,
+   "non_salesforce": true,
+   "careers": "https://careers.persistent.com/",
+   "website": "https://www.persistent.com",
+   "key": "persistent-systems"
   },
-  "it_only": true,
-  "role_note": "IT / software / Salesforce / data / cloud / QA only across every company. No sales, marketing, HR, finance, legal, warehouse, or other business roles.",
-  "synced_at": "2026-12-29T12:00:00-05:00"
+  {
+   "name": "Acuity Analytics",
+   "short": "Acuity",
+   "aliases": [
+    "Acuity Knowledge Partners"
+   ],
+   "linkedin": "https://www.linkedin.com/company/acuityanalytics",
+   "keyword": "IT",
+   "keyword_note": "IT / software engineering only \u2014 full stack, Salesforce, .NET, UI, C/C++, data engineering, QA/SDET, architects. No analyst or business roles.",
+   "role_include_examples": [
+    "full stack",
+    "Salesforce",
+    ".NET",
+    "developer",
+    "engineer (software)",
+    "architect",
+    "programmer",
+    "UI",
+    "QA",
+    "SDET",
+    "DevOps",
+    "Snowflake",
+    "ETL"
+   ],
+   "role_exclude": [
+    "analyst",
+    "business operations",
+    "fund accounting",
+    "credit",
+    "investment banking",
+    "loan operations",
+    "equity research",
+    "quant research",
+    "IFRS",
+    "compliance",
+    "petroleum",
+    "survey",
+    "presales",
+    "executive assistant",
+    "legal",
+    "cosec"
+   ],
+   "location": "India",
+   "salesforce": true,
+   "non_salesforce": true,
+   "careers": "https://www.acuitykp.com/careers/",
+   "website": "https://www.acuitykp.com",
+   "key": "acuity-analytics"
+  },
+  {
+   "name": "Ciklum",
+   "short": "Ciklum",
+   "aliases": [],
+   "linkedin": "https://www.linkedin.com/company/ciklum",
+   "keyword": "IT",
+   "keyword_note": "IT / software only. US / UK / India.",
+   "locations": [
+    "United States",
+    "United Kingdom",
+    "India"
+   ],
+   "salesforce": true,
+   "non_salesforce": true,
+   "careers": "https://www.ciklum.com/careers",
+   "website": "https://www.ciklum.com",
+   "key": "ciklum"
+  },
+  {
+   "name": "Carrier",
+   "short": "Carrier",
+   "aliases": [
+    "Carrier Corporation",
+    "Carrier Global"
+   ],
+   "linkedin": "https://www.linkedin.com/company/carrier",
+   "keyword": "Salesforce ecosystem",
+   "keywords": [
+    "Salesforce",
+    "Service Cloud",
+    "Sales Cloud",
+    "Experience Cloud",
+    "Marketing Cloud",
+    "CPQ",
+    "Revenue Cloud",
+    "Agentforce",
+    "ServiceMax",
+    "SFDC",
+    "Service Max",
+    "Field Service"
+   ],
+   "location": "India",
+   "keyword_note": "Salesforce ecosystem including ServiceMax, Service Cloud, CPQ, Agentforce",
+   "salesforce": true,
+   "non_salesforce": false,
+   "careers": "https://careers.carrier.com/",
+   "website": "https://www.carrier.com",
+   "key": "carrier"
+  },
+  {
+   "name": "Randstad",
+   "short": "Randstad",
+   "aliases": [
+    "Randstad GDC",
+    "Randstad India",
+    "Randstad Sourceright"
+   ],
+   "linkedin": "https://www.linkedin.com/company/randstad",
+   "keyword": "Salesforce",
+   "location": "Bangalore",
+   "location_note": "Bangalore GDC only",
+   "keyword_note": "Salesforce only",
+   "salesforce": true,
+   "non_salesforce": false,
+   "careers": "https://www.randstad.in/jobs/",
+   "website": "https://www.randstad.in",
+   "key": "randstad"
+  },
+  {
+   "name": "Merkle",
+   "short": "Merkle",
+   "aliases": [
+    "Merkle Dentsu",
+    "Merkle Inc",
+    "Merkle India",
+    "dentsu Merkle"
+   ],
+   "linkedin": "https://www.linkedin.com/company/merkleinc",
+   "keyword": "Salesforce",
+   "keywords": [
+    "Salesforce",
+    "SFDC",
+    "Marketing Cloud",
+    "Data Cloud",
+    "Commerce Cloud",
+    "Sales Cloud",
+    "Service Cloud",
+    "Experience Cloud",
+    "Agentforce",
+    "MC Connect",
+    "Personalization"
+   ],
+   "location": "India",
+   "keyword_note": "Salesforce hiring or employee posts declaring Salesforce hiring. India only.",
+   "location_note": "India only",
+   "salesforce": true,
+   "non_salesforce": false,
+   "careers": "https://www.merkle.com/en/careers.html",
+   "website": "https://www.merkle.com",
+   "key": "merkle"
+  },
+  {
+   "name": "Tachyon Technologies",
+   "short": "Tachyon",
+   "aliases": [
+    "Tachyon"
+   ],
+   "linkedin": "https://www.linkedin.com/company/tachyon-technologies-inc",
+   "keyword": "Salesforce+other",
+   "keyword_note": "Salesforce plus official non-Salesforce careers. Do not invent 404'd WordPress Salesforce slugs; use live /wp-json/wp/v2/job plus employee posts.",
+   "location": null,
+   "locations": [
+    "United States",
+    "India"
+   ],
+   "salesforce": true,
+   "non_salesforce": true,
+   "careers": "https://www.tachyontech.com/careers/",
+   "website": "https://www.tachyontech.com",
+   "key": "tachyon-technologies"
+  },
+  {
+   "name": "Liberty Personnel Services",
+   "short": "Liberty",
+   "aliases": [
+    "Liberty Jobs",
+    "Liberty Personal Services",
+    "Liberty Personnel"
+   ],
+   "linkedin": "https://www.linkedin.com/company/liberty-personnel-services-inc",
+   "keyword": "Salesforce",
+   "keyword_note": "Staffing firm. Include Salesforce / SFDC roles they are hiring for (client or internal). Flag as agency listings.",
+   "location": "United States",
+   "salesforce": true,
+   "non_salesforce": false,
+   "careers": "https://libertyjobs.com/",
+   "website": "https://libertyjobs.com",
+   "key": "liberty-personnel-services"
+  },
+  {
+   "name": "InfoVision",
+   "short": "InfoVision",
+   "aliases": [
+    "InfoVision Inc",
+    "Infovision"
+   ],
+   "linkedin": "https://www.linkedin.com/company/infovision",
+   "keyword": "Salesforce+other",
+   "keyword_note": "Salesforce plus official non-Salesforce careers. US and India.",
+   "locations": [
+    "United States",
+    "India"
+   ],
+   "salesforce": true,
+   "non_salesforce": true,
+   "careers": "https://www.infovision.com/careers/",
+   "website": "https://www.infovision.com",
+   "key": "infovision"
+  },
+  {
+   "name": "Lloyd's List Intelligence",
+   "short": "Lloyd List",
+   "aliases": [
+    "Lloyd List",
+    "Lloyd's List",
+    "Lloyd's List Intelligence",
+    "Lloyds List"
+   ],
+   "linkedin": "https://www.linkedin.com/company/lloyds-list-intelligence",
+   "keyword": "Salesforce+other",
+   "keyword_note": "Salesforce plus official careers. Maritime intelligence, London / global.",
+   "locations": [
+    "United Kingdom",
+    "United States",
+    "India"
+   ],
+   "salesforce": true,
+   "non_salesforce": true,
+   "careers": "https://careers.lloydslistintelligence.com/",
+   "website": "https://www.lloydslistintelligence.com",
+   "key": "lloyds-list-intelligence"
+  },
+  {
+   "name": "Copeland",
+   "short": "Copeland",
+   "aliases": [
+    "Copeland LP",
+    "Coplan"
+   ],
+   "linkedin": "https://www.linkedin.com/company/copeland",
+   "keyword": "Salesforce+other",
+   "locations": [
+    "United States",
+    "India"
+   ],
+   "salesforce": true,
+   "non_salesforce": true,
+   "careers": "https://www.copeland.com/en-us/careers",
+   "website": "https://www.copeland.com",
+   "key": "copeland"
+  },
+  {
+   "name": "ORS Nasco",
+   "short": "ORS Nasco",
+   "aliases": [
+    "ORSNasco",
+    "Ors Nasco"
+   ],
+   "linkedin": "https://www.linkedin.com/company/ors-nasco",
+   "keyword": "Salesforce+other",
+   "location": "United States",
+   "salesforce": true,
+   "non_salesforce": true,
+   "careers": "https://www.orsnasco.com/",
+   "website": "https://www.orsnasco.com",
+   "key": "ors-nasco"
+  },
+  {
+   "name": "Zinnia",
+   "short": "Zinnia",
+   "aliases": [
+    "SE2",
+    "Zinnia Insurance",
+    "zinniatm"
+   ],
+   "linkedin": "https://www.linkedin.com/company/zinniatm",
+   "keyword": "Salesforce+other",
+   "location": "United States",
+   "salesforce": true,
+   "non_salesforce": true,
+   "careers": "https://www.zinnia.com/careers",
+   "website": "https://www.zinnia.com",
+   "key": "zinnia"
+  },
+  {
+   "name": "Syfter",
+   "short": "Syfter",
+   "aliases": [
+    "The Syfter Group"
+   ],
+   "linkedin": "https://www.linkedin.com/company/syfter",
+   "keyword": "Salesforce",
+   "keyword_note": "Staffing firm. Salesforce roles they post.",
+   "location": "United States",
+   "salesforce": true,
+   "non_salesforce": false,
+   "careers": "https://syfter.com/",
+   "website": "https://syfter.com",
+   "key": "syfter"
+  },
+  {
+   "name": "Mouri Tech",
+   "short": "Mouri Tech",
+   "aliases": [
+    "MOURI Tech",
+    "Mouritech"
+   ],
+   "linkedin": "https://www.linkedin.com/company/mouri-tech",
+   "keyword": "Salesforce",
+   "locations": [
+    "United States",
+    "India"
+   ],
+   "salesforce": true,
+   "non_salesforce": false,
+   "careers": "https://www.mouritech.com/careers/",
+   "website": "https://www.mouritech.com",
+   "key": "mouri-tech"
+  },
+  {
+   "name": "Marlabs",
+   "short": "Marlabs",
+   "aliases": [
+    "Marlabs Inc"
+   ],
+   "linkedin": "https://www.linkedin.com/company/marlabs",
+   "keyword": "Salesforce",
+   "locations": [
+    "United States",
+    "India"
+   ],
+   "salesforce": true,
+   "non_salesforce": false,
+   "careers": "https://www.marlabs.com/career",
+   "website": "https://www.marlabs.com",
+   "key": "marlabs"
+  },
+  {
+   "name": "Birlasoft",
+   "short": "Birlasoft",
+   "aliases": [
+    "Birla Soft"
+   ],
+   "linkedin": "https://www.linkedin.com/company/birlasoft",
+   "keyword": "Salesforce",
+   "locations": [
+    "United States",
+    "India"
+   ],
+   "salesforce": true,
+   "non_salesforce": false,
+   "careers": "https://www.birlasoft.com/company/careers",
+   "website": "https://www.birlasoft.com",
+   "key": "birlasoft"
+  },
+  {
+   "name": "Jade Global",
+   "short": "Jade Global",
+   "aliases": [],
+   "linkedin": "https://www.linkedin.com/company/jade-global",
+   "keyword": "Salesforce",
+   "location": null,
+   "salesforce": true,
+   "non_salesforce": true,
+   "careers": "https://www.jadeglobal.com/careers",
+   "website": "https://www.jadeglobal.com",
+   "key": "jade-global"
+  },
+  {
+   "name": "YASH Technologies",
+   "short": "YASH",
+   "aliases": [],
+   "linkedin": "https://www.linkedin.com/company/yash-technologies",
+   "keyword": "Salesforce",
+   "location": null,
+   "salesforce": true,
+   "non_salesforce": true,
+   "careers": "https://www.yash.com/careers/",
+   "website": "https://www.yash.com",
+   "key": "yash-technologies"
+  }
+ ],
+ "staffing_leads": {
+  "enabled": true,
+  "tab": "US Staffing Leads",
+  "geo": "US",
+  "company_size_prefer": 2000,
+  "company_size_cap": 5000,
+  "roles": "junior / admin-level Salesforce",
+  "sources": [
+   "linkedin",
+   "indeed",
+   "ziprecruiter"
+  ]
+ },
+ "it_only": true,
+ "role_note": "IT / software / Salesforce / data / cloud / QA only across every company. No sales, marketing, HR, finance, legal, warehouse, or other business roles.",
+ "synced_at": "2026-12-29T12:00:00-05:00"
 }
