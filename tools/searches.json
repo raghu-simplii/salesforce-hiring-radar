@@ -2,6 +2,7 @@
  "_note": "Every LinkedIn search a refresh runs. Base URL: https://www.linkedin.com/jobs/search/?f_TPR=r2592000&sortBy=DD&<query>&<geo>. Page with &start=25,50,... until a page returns 0 cards. Geos: IN=location=India&geoId=102713980, US=location=United%20States&geoId=103644278, UK=location=United%20Kingdom&geoId=101165590.",
  "salesforce_keyword": [
   ["persistent","keywords=Salesforce&f_C=5034",["IN","US"]],
+  ["jadeglobal","keywords=Salesforce&f_C=1656268",["IN","US"]],["yash","keywords=Salesforce&f_C=8493",["IN","US"]],
   ["birlasoft","keywords=Salesforce&f_C=4661",["IN","US"]],
   ["acuity","keywords=Salesforce&f_C=30242966",["IN"]],
   ["ciklum","keywords=Salesforce&f_C=9183",["IN","US","UK"]],
@@ -18,7 +19,7 @@
   ["merkle","keywords=Salesforce%20OR%20SFDC%20OR%20%22Marketing%20Cloud%22&f_C=7947",["IN"]]
  ],
  "all_roles": [
-  ["persistent","f_C=5034",["IN","US"]],["ciklum","f_C=9183",["US","IN","UK"]],["tachyon","f_C=2604933",["US","IN"]],
+  ["persistent","f_C=5034",["IN","US"]],["jadeglobal","f_C=1656268",["IN","US"]],["yash","f_C=8493",["IN","US"]],["ciklum","f_C=9183",["US","IN","UK"]],["tachyon","f_C=2604933",["US","IN"]],
   ["infovision","f_C=282692",["US","IN"]],["acuity","f_C=30242966",["IN"]],["copeland","f_C=92634982",["US","IN"]],
   ["copeland-USIT","keywords=software%20OR%20developer%20OR%20data%20OR%20cloud%20OR%20IT&f_C=92634982",["US"]],
   ["zinnia","f_C=87226390",["US"]],["lloyds","f_C=1565913",["UK"]],["orsnasco","f_C=861425",["US"]],["marlabs","f_C=11350",["US"]]

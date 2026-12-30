@@ -6,7 +6,8 @@ REPO=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if len(sys.argv)!=4: sys.exit('usage: build_hits.py YYYY-MM-DD scans/linkedin-YYYY-MM-DD.txt out_hits.json')
 SCAN=datetime.date.fromisoformat(sys.argv[1]); SCAN_S=sys.argv[1]
 cfg=json.load(open(REPO+'/config.json'))
-CO={ 'persistent':('persistent-systems','Persistent Systems','Persistent'),
+CO={ 'jadeglobal':('jade-global','Jade Global','Jade Global'),'yash':('yash-technologies','YASH Technologies','YASH'),
+ 'persistent':('persistent-systems','Persistent Systems','Persistent'),
  'birlasoft':('birlasoft','Birlasoft','Birlasoft'), 'acuity':('acuity-analytics','Acuity Analytics','Acuity'),
  'carrier':('carrier','Carrier','Carrier'), 'tachyon':('tachyon-technologies','Tachyon Technologies','Tachyon'),
  'infovision':('infovision','InfoVision','InfoVision'), 'copeland':('copeland','Copeland','Copeland'),
