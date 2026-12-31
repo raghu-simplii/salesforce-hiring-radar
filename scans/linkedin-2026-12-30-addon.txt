@@ -1,0 +1,299 @@
+jadeglobal-IN-1|4503029936|Salesforce Developer|Jade Global|Bengaluru|2 weeks
+jadeglobal-IN-1|4507035609|Salesforce SOX Analyst|Jade Global|Bengaluru|1 day
+jadeglobal-IN-1|4503030830|Senior Business Analyst – CPQ   CLM|Jade Global|Bengaluru|2 weeks
+jadeglobal-IN-1|4507363533|QA Automation Engineer (Playwright) + Salesforce|Jade Global|Hyderabad|15 hours
+jadeglobal-IN-1|4507359905|QA Automation Engineer (Playwright) + Salesforce|Jade Global|Pune Division|15 hours
+jadeglobal-IN-1|4507354982|QA Automation Engineer (Playwright) + Salesforce|Jade Global|Bengaluru|15 hours
+jadeglobal-IN-1|4499132669|ERP Sales - ROW|Jade Global|Pune City (Hybrid)|2 weeks
+jadeglobal-IN-1|4499248380|Sr Workato Developer|Jade Global|Hyderabad|3 weeks
+jadeglobal-IN-1|4496429694|Workato Developer |Workato Developer|Jade Global|3 weeks
+jadeglobal-IN-1|4499865153|Sr Workato Developer|Jade Global|Hyderabad|3 weeks
+jadeglobal-IN-1|4499246409|Sr Workato Developer|Jade Global|Pune Division|3 weeks
+jadeglobal-IN-1|4499860232|Sr Workato Developer|Jade Global|Pune Division|3 weeks
+jadeglobal-US-1|4497329799|Salesforce BSA|Jade Global|Sunnyvale, CA (On-site)|3 weeks
+jadeglobal-US-1|4502274417|Enterprise AI Architect|Jade Global|San Jose, CA|2 weeks
+jadeglobal-US-1|4506216896|Senior Project Manager – Oracle   Salesforce Implementations (Hands-On Delivery)|Jade Global|San Francisco Bay Area (On-site)|1 day
+jadeglobal-US-1|4499371497|Senior Program Manager with extensive Oracle and Salesforce Experience|Jade Global|San Francisco Bay Area (On-site)|1 week
+jadeglobal-US-1|4481123794|Industry Principal – Healthcare   Life Sciences|Jade Global|United States (Remote)|1 week
+jadeglobal-US-1|4507080186|Industry Consultant – Healthcare   Life Sciences|Jade Global|Irving, TX|1 day
+jadeglobal-US-1|4503048239|Engagement Director – Transformation Programs|Jade Global|San Jose, CA|2 weeks
+jadeglobal-US-1|4501868178|Engagement Director – Transformation Programs|Jade Global|San Francisco, CA (On-site)|1 week
+jadeglobal-US-1|4502477970|Industry Consultant – Hi-Tech (Semicon) | Senior Director|Jade Global|San Jose, CA (On-site)|1 week
+ALL-jadeglobal-IN-1|4503029936|Salesforce Developer|Jade Global|Bengaluru|2 weeks
+ALL-jadeglobal-IN-1|4495466263|Snowflake Data Engineer with Cortex AI |Snowflake Data Engineer with Cortex AI|Jade Global|3 weeks
+ALL-jadeglobal-IN-1|4499934661|Oracle Fusion OM , Inventory and Shipping functional|Jade Global|Pune City (Hybrid)|2 weeks
+ALL-jadeglobal-IN-1|4502845875|Netsuite Finance ARM(Adv Revenue Management)   Fixed Assets Management   Finance|Jade Global|Pune District (Hybrid)|1 week
+ALL-jadeglobal-IN-1|4507035609|Salesforce SOX Analyst|Jade Global|Bengaluru|1 day
+ALL-jadeglobal-IN-1|4503030830|Senior Business Analyst – CPQ   CLM|Jade Global|Bengaluru|2 weeks
+ALL-jadeglobal-IN-1|4493087815|F2F - Jade Hyd Ofc - 5th Dec -Oracle Fusion PPM Lead - Contracts, Billing, Revenue|Jade Global|Hyderabad (Hybrid)|3 weeks
+ALL-jadeglobal-IN-1|4493092468|OIC architect |OIC architect|Jade Global|1 week
+ALL-jadeglobal-IN-1|4499292485|SCM Functional Architect|Jade Global|Pune Division|3 weeks
+ALL-jadeglobal-IN-1|4499248380|Sr Workato Developer|Jade Global|Hyderabad|3 weeks
+ALL-jadeglobal-IN-1|4468572710|Oracle GTM (Global Trade Management)|Jade Global|Pune City (Hybrid)|1 week
+ALL-jadeglobal-IN-1|4503051140|Oracle Sales Cloud   Service Cloud Consultant|Jade Global|Hyderabad|2 weeks
+ALL-jadeglobal-IN-1|4503046310|Oracle Sales Cloud   Service Cloud Consultant|Jade Global|Pune Division|2 weeks
+ALL-jadeglobal-IN-1|4505175887|Sustainability Lead|Jade Global|Pune Division|1 week
+ALL-jadeglobal-IN-1|4499865153|Sr Workato Developer|Jade Global|Hyderabad|3 weeks
+ALL-jadeglobal-IN-1|4507359905|QA Automation Engineer (Playwright) + Salesforce|Jade Global|Pune Division|15 hours
+ALL-jadeglobal-IN-1|4499127489|Oracle Cloud Security   Risk Management Specialist|Jade Global|Pune City (Hybrid)|2 weeks
+ALL-jadeglobal-IN-1|4495476288|ServiceNow Technical Manager|Jade Global|Hyderabad (Hybrid)|3 weeks
+ALL-jadeglobal-IN-1|4455819890|Oracle Revenue Management Cloud|Jade Global|Pune City (Hybrid)|1 week
+ALL-jadeglobal-IN-1|4507354982|QA Automation Engineer (Playwright) + Salesforce|Jade Global|Bengaluru|15 hours
+ALL-jadeglobal-IN-1|4492366914|Boomi Manager|Jade Global|Pune City (Hybrid)|2 weeks
+ALL-jadeglobal-IN-1|4505351142|Oracle RMCS|Jade Global|Pune City (Hybrid)|21 hours
+ALL-jadeglobal-IN-1|4500385413|Senior Oracle Fusion Project Manager|Jade Global|Bengaluru (Hybrid)|2 weeks
+ALL-jadeglobal-IN-1|4493808316|SAP SD Functional +SOM BRIM|Jade Global|Pune City (Hybrid)|1 week
+ALL-jadeglobal-IN-1|4501326018|Senior Oracle Fusion Project Manager|Jade Global|Pune Division|2 weeks
+ALL-jadeglobal-IN-2|4507363533|QA Automation Engineer (Playwright) + Salesforce|Jade Global|Hyderabad|15 hours
+ALL-jadeglobal-IN-2|4501676596|Workday Financials Integration Consultant|Jade Global|Pune District (Hybrid)|1 week
+ALL-jadeglobal-IN-2|4505931650|Workday Extend Developer|Jade Global|Hyderabad|1 week
+ALL-jadeglobal-IN-2|4505334978|R-106889 Oracle Sales Cloud   Service Cloud Consultant |R-106889 Oracle Sales Cloud   Service Cloud Consultant|Jade Global|21 hours
+ALL-jadeglobal-IN-2|4507396625|NetSuite Functional lead- SCM|Jade Global|Pune Division|9 hours
+ALL-jadeglobal-IN-2|4501110889|R-106889 Oracle Sales Cloud   Service Cloud Consultant |R-106889 Oracle Sales Cloud   Service Cloud Consultant|Jade Global|2 weeks
+ALL-jadeglobal-IN-2|4507508211|Netsuite Data Migration Lead|Jade Global|Pune Division|9 hours
+ALL-jadeglobal-IN-2|4499938545|Oracle RMCS Functional|Jade Global|Pune City (Hybrid)|2 weeks
+ALL-jadeglobal-IN-2|4494825102|Oracle Fusion Finance Techno-Functional Architect|Jade Global|Pune City (On-site)|1 month
+ALL-jadeglobal-IN-2|4496429694|Workato Developer |Workato Developer|Jade Global|3 weeks
+ALL-jadeglobal-IN-2|4501312492|Senior Oracle Fusion Project Manager|Jade Global|Hyderabad|2 weeks
+ALL-jadeglobal-IN-2|4502213327|Project Manager (SCM Programme)|Jade Global|Pune Division|2 weeks
+ALL-jadeglobal-IN-2|4503482286|SAP MDM/MDG Consultant|Jade Global|Pune Division|1 week
+ALL-jadeglobal-IN-2|4499132669|ERP Sales - ROW|Jade Global|Pune City (Hybrid)|2 weeks
+ALL-jadeglobal-IN-2|4505939216|Senior Oracle Fusion Project Manager|Jade Global|Pune Division|1 week
+ALL-jadeglobal-IN-2|4507398566|NetSuite Technical Project Manager|Jade Global|Pune Division|9 hours
+ALL-jadeglobal-IN-2|4499860232|Sr Workato Developer|Jade Global|Pune Division|3 weeks
+ALL-jadeglobal-IN-2|4499246409|Sr Workato Developer|Jade Global|Pune Division|3 weeks
+ALL-jadeglobal-IN-2|4501320164|Senior Oracle Fusion Project Manager|Jade Global|Chandigarh|2 weeks
+ALL-jadeglobal-IN-2|4501315409|Senior Oracle Fusion Project Manager|Jade Global|Jaipur|2 weeks
+ALL-jadeglobal-IN-2|4492383229|Boomi with EDI|Jade Global|Pune City (Hybrid)|2 weeks
+ALL-jadeglobal-IN-2|4501949595|NetSuite Finance ARM Consultant|Jade Global|Pune Division|2 weeks
+ALL-jadeglobal-IN-2|4501314425|Senior Oracle Fusion Project Manager|Jade Global|Kolkata|2 weeks
+ALL-jadeglobal-IN-2|4490848355|Oracle Fusion Data Conversion Lead (hands-on)|Jade Global|Pune City (On-site)|2 weeks
+ALL-jadeglobal-IN-2|4469311156|Oracle SCM Manufacturing and Planning|Jade Global|Pune City (Hybrid)|1 week
+ALL-jadeglobal-IN-3|4501111927|SAP CPI with C4C integration |SAP CPI with C4C integration|Jade Global|2 weeks
+ALL-jadeglobal-IN-3|4462288573|Oracle SCM Manufacturing and Planning |Oracle SCM Manufacturing and Planning|Jade Global|1 month
+ALL-jadeglobal-IN-3|4488908119|R-106379 Oracle HCM API and MCP Integration Consultant|Jade Global|Pune City (Hybrid)|2 weeks
+ALL-jadeglobal-IN-3|4490873063|Oracle Fusion Analytics – Finance Functional Consultant|Jade Global|Pune City (Hybrid)|2 weeks
+ALL-jadeglobal-IN-3|4487446567|Coupa Consultant |Coupa Consultant|Jade Global|3 weeks
+ALL-jadeglobal-IN-3|4501964124|NetSuite Finance ARM Consultant|Jade Global|Hyderabad|2 weeks
+ALL-jadeglobal-IN-3|4501307957|Boomi Developer 4 - 7 Years|Jade Global|Pune Division|2 weeks
+ALL-jadeglobal-IN-3|4501342685|Security Administration Lead|Jade Global|Pune Division|2 weeks
+ALL-jadeglobal-IN-3|4496470669|Oracle Fusion SCM - OM|Jade Global|Pune City (Hybrid)|3 weeks
+ALL-jadeglobal-IN-3|4455826835|OraclePPM Project Portfolio Management |OraclePPM Project Portfolio Management|Jade Global|1 week
+ALL-jadeglobal-IN-3|4501675447|Workday Financials O2C Consultant |Workday Financials O2C Consultant|Jade Global|1 week
+ALL-jadeglobal-IN-3|4505366674|SAP MDM consultant|Jade Global|Pune City (Hybrid)|14 hours
+ALL-jadeglobal-IN-3|4503471724|Oracle BA|Jade Global|Pune Division|1 week
+ALL-jadeglobal-IN-3|4501356268|Security Controls (Segregation of duties / SOD) - Risk Management|Jade Global|Pune Division|2 weeks
+ALL-jadeglobal-IN-3|4499405349|Oracle Fusion Finance Functional Consultant|Jade Global|Pune Division|3 weeks
+ALL-jadeglobal-IN-3|4495149685|Oracle Fusion PPM Lead - Contracts, Billing, Revenue|Jade Global|Pune City (Hybrid)|1 month
+ALL-jadeglobal-IN-3|4503480350|Sr. Oracle EBS Functional Consultant|Jade Global|Pune Division|1 week
+ALL-jadeglobal-IN-3|4493086775|F2F -OIC Developer - 5th Dec  - Jade Baner Ofc|Jade Global|Pune City (On-site)|3 weeks
+ALL-jadeglobal-IN-3|4502064668|Oracle Fusion PPM Lead - Contracts, Billing, Revenue|Jade Global|Pune City (Hybrid)|1 week
+ALL-jadeglobal-IN-3|4493402203|F2F -OIC Developer - 5th Dec  - Jade Hyd Ofc|Jade Global|Hyderabad (On-site)|3 weeks
+ALL-jadeglobal-IN-3|4503152831|Oracle Agile PLM + PDH|Jade Global|Pune City (Hybrid)|1 week
+ALL-jadeglobal-IN-3|4495142912|OIC+VBCS|Jade Global|Pune City (On-site)|1 month
+ALL-jadeglobal-IN-3|4499408266|Oracle Fusion Finance Functional Consultant|Jade Global|Hyderabad|3 weeks
+ALL-jadeglobal-IN-3|4505355051|Oracle Fusion FIN Lead - GL, FA, CM, Tax, Cross-charge (RTR)|Jade Global|Pune City (Hybrid)|21 hours
+ALL-jadeglobal-IN-3|4502076258|Oracle Fusion FIN Lead - GL, FA, CM, Tax, Cross-charge (RTR)|Jade Global|Pune City (Hybrid)|1 week
+ALL-jadeglobal-IN-4|4503197007|Oracle Fusion FIN Lead - GL, FA, CM, Tax, Cross-charge (RTR) |Oracle Fusion FIN Lead - GL, FA, CM, Tax, Cross-charge (RTR)|Jade Global|1 week
+ALL-jadeglobal-IN-4|4505342574|Netsuite Finance ARM(Adv Revenue Management)   Fixed Assets Management   Finance|Jade Global|Pune District (Hybrid)|21 hours
+ALL-jadeglobal-IN-4|4493094468|F2F - Jade Baner Ofc - 5th Dec -Oracle Fusion PPM Lead - Contracts, Billing, Revenue|Jade Global|Pune City (Hybrid)|3 weeks
+ALL-jadeglobal-US-1|4502274417|Enterprise AI Architect|Jade Global|San Jose, CA|2 weeks
+ALL-jadeglobal-US-1|4497329799|Salesforce BSA|Jade Global|Sunnyvale, CA (On-site)|3 weeks
+ALL-jadeglobal-US-1|4502346385|Forward Deployed Engineer|Jade Global|United States (Remote)|1 week
+ALL-jadeglobal-US-1|4501865042|Engagement Director – Transformation Programs|Jade Global|San Francisco Bay Area (On-site)|2 weeks
+ALL-jadeglobal-US-1|4502477970|Industry Consultant – Hi-Tech (Semicon) | Senior Director|Jade Global|San Jose, CA (On-site)|1 week
+ALL-jadeglobal-US-1|4503048239|Engagement Director – Transformation Programs|Jade Global|San Jose, CA|2 weeks
+ALL-jadeglobal-US-1|4501868178|Engagement Director – Transformation Programs|Jade Global|San Francisco, CA (On-site)|1 week
+ALL-jadeglobal-US-1|4479374054|Forward Deployed Engineer - Architect|Jade Global|Texas, United States (Remote)|2 weeks
+ALL-jadeglobal-US-1|4506216896|Senior Project Manager – Oracle   Salesforce Implementations (Hands-On Delivery)|Jade Global|San Francisco Bay Area (On-site)|1 day
+ALL-jadeglobal-US-1|4486301127|Oracle Fusion HCM Architect (CoE)|Jade Global|San Jose, CA (Hybrid)|2 weeks
+ALL-jadeglobal-US-1|4502466588|Boomi Architect|Jade Global|San Jose, CA (On-site)|1 week
+ALL-jadeglobal-US-1|4497345674|R-106752 PM - CX migration [Adobe AEM Cloud migration]|Jade Global|San Jose, CA (On-site)|3 weeks
+ALL-jadeglobal-US-1|4481123794|Industry Principal – Healthcare   Life Sciences|Jade Global|United States (Remote)|1 week
+ALL-jadeglobal-US-1|4492525333|Program Project Manager|Jade Global|San Jose, CA (On-site)|2 weeks
+ALL-jadeglobal-US-1|4499371497|Senior Program Manager with extensive Oracle and Salesforce Experience|Jade Global|San Francisco Bay Area (On-site)|1 week
+ALL-jadeglobal-US-1|4507080186|Industry Consultant – Healthcare   Life Sciences|Jade Global|Irving, TX|1 day
+ALL-jadeglobal-US-1|4494094016|Project / Program Manager – PMO|Jade Global|Irving, TX (On-site)|1 week
+ALL-jadeglobal-US-1|4501858405|Director / Senior Director – ERP Finance Transformation (Principal Consultant)|Jade Global|Irving, TX (Hybrid)|2 weeks
+ALL-jadeglobal-US-1|4503348548|SAP S/4HANA SD Architect|Jade Global|Sunnyvale, CA (Hybrid)|1 week
+ALL-jadeglobal-US-1|4501816242|AVP Enterprise Sales|Jade Global|San Francisco Bay Area (On-site)|1 week
+ALL-jadeglobal-US-1|4505481847|SCM Functional Architect|Jade Global|San Jose, CA|1 week
+ALL-jadeglobal-US-1|4499766004|IT Administrator – Network   End-User Support|Jade Global|Seattle, WA (On-site)|2 days
+ALL-jadeglobal-US-1|4451438802|Oracle Fusion SCM Lead|Jade Global|San Jose, CA (Remote)|2 weeks
+ALL-jadeglobal-US-1|4501491708|Oracle Fusion Finance Functional Lead / SME (Implementation, Enhancements   Production Support)|Jade Global|San Jose, CA (On-site)|1 week
+ALL-jadeglobal-US-1|4464542275|Lead Oracle Fusion SCM Consultant (Manufacturing, Inventory, Costing   Planning)|Jade Global|San Jose, CA (Remote)|3 weeks
+yash-IN-1|4498705748|Sr. Software Engineer - Salesforce Administration Job|YASH Technologies|Pune Division|2 weeks
+yash-IN-1|4497505663|Sr. Software Engineer - Salesforce Development Job|YASH Technologies|Bengaluru|3 weeks
+yash-IN-1|4501233937|Sr. Software Engineer - Salesforce Job|YASH Technologies|Bengaluru|2 weeks
+yash-IN-1|4500129352|Associate Lead Consultant - Smart Recruiter Job|YASH Technologies|Bengaluru|2 weeks
+yash-US-1|4499361370|MDM Architect|YASH Technologies|Chicago, IL (On-site)|3 weeks
+ALL-yash-IN-1|4497128780|Manager Business Consulting - Digital Business Transformation Job|YASH Technologies|Hyderabad|3 weeks
+ALL-yash-IN-1|4499370441|Lead Data Architect Job|YASH Technologies|Pune Division|3 weeks
+ALL-yash-IN-1|4497505663|Sr. Software Engineer - Salesforce Development Job|YASH Technologies|Bengaluru|3 weeks
+ALL-yash-IN-1|4505253452|Business Analyst - RPA BA Job|YASH Technologies|Bengaluru|5 days
+ALL-yash-IN-1|4501233937|Sr. Software Engineer - Salesforce Job|YASH Technologies|Bengaluru|2 weeks
+ALL-yash-IN-1|4498705748|Sr. Software Engineer - Salesforce Administration Job|YASH Technologies|Pune Division|2 weeks
+ALL-yash-IN-1|4504992979|Sr. Consultant - Microsoft Dynamics CRM Job|YASH Technologies|Pune/Pimpri-Chinchwad Area|6 days
+ALL-yash-IN-1|4503620252|Sr. Software Engineer - ServiceNow Developer Job|YASH Technologies|Bengaluru|1 week
+ALL-yash-IN-1|4497403953|Contractor - MS Dynamics 365 Job|YASH Technologies|Indore|3 weeks
+ALL-yash-IN-1|4499375295|Data Architect Job|YASH Technologies|Pune Division|3 weeks
+ALL-yash-IN-1|4500598934|Sr. Data Engineer - Microsoft Fabric Job|YASH Technologies|Pune Division|2 weeks
+ALL-yash-IN-1|4499753789|Sr. Software Engineer - MS Power Platform Job|YASH Technologies|Bengaluru|2 weeks
+ALL-yash-IN-1|4500985008|Sr. Software Engineer - UI/UX design Job|YASH Technologies|Bengaluru|2 weeks
+ALL-yash-IN-1|4500918144|Sr. Data Engineer - Python Job|YASH Technologies|Pune Division|2 weeks
+ALL-yash-IN-1|4499383061|Tech Lead - Python Job|YASH Technologies|Pune Division|3 weeks
+ALL-yash-IN-1|4505594318|Sr. Consultant - Microsoft Dynamics CRM Job|YASH Technologies|Hyderabad|2 days
+ALL-yash-IN-1|4502909748|Data Engineer - Palantir Job|YASH Technologies|Bengaluru|1 week
+ALL-yash-IN-1|4499772011|Sr. Software Engineer - Data Engineering Job|YASH Technologies|Pune Division|2 weeks
+ALL-yash-IN-1|4498411281|Associate Consultant - SCM AI Job|YASH Technologies|Pune Division|3 weeks
+ALL-yash-IN-1|4504660670|Sr. Consultant - Digital Workplace Job|YASH Technologies|Bengaluru|1 week
+ALL-yash-IN-1|4500906698|Project Lead - Agile Coaching Job|YASH Technologies|Pune Division|2 weeks
+ALL-yash-IN-1|4498398916|Associate Consultant - SAP ABAP Job|YASH Technologies|Hyderabad|2 weeks
+ALL-yash-IN-1|4499368483|Sr. Software Engineer - Python Job|YASH Technologies|Pune Division|3 weeks
+ALL-yash-IN-1|4503608720|Sr. Technical Architect - Master Data Governance (MDG) Job|YASH Technologies|Pune Division|1 week
+ALL-yash-IN-1|4499324776|Consultant - SAP GTS Job|YASH Technologies|Bengaluru|3 weeks
+ALL-yash-IN-2|4502910721|Technical Architect - Master Data Management (MDM) Job|YASH Technologies|Pune Division|1 week
+ALL-yash-IN-2|4496294179|Sr. Software Engineer - Loftware Spectrum Job|YASH Technologies|Bengaluru|1 month
+ALL-yash-IN-2|4504659749|Sr. Tech Lead - SnowFlake Job|YASH Technologies|Bengaluru|1 week
+ALL-yash-IN-2|4499768084|Tech Lead - Tech Business Analyst(Product Owner) Job|YASH Technologies|Hyderabad|2 weeks
+ALL-yash-IN-2|4497308320|Sr. Software Engineer - SnowFlake Job|YASH Technologies|Hyderabad|3 weeks
+ALL-yash-IN-2|4504661671|Sr. Software Engineer - .NET C# Job|YASH Technologies|Pune Division|1 week
+ALL-yash-IN-2|4500967667|Sr. Data Analyst - SAP Job|YASH Technologies|Pune Division|2 weeks
+ALL-yash-IN-2|4502148481|Program Manager(D A) Job|YASH Technologies|Bengaluru|2 weeks
+ALL-yash-IN-2|4500985009|Sr. Solution Architect - SAP PP Job|YASH Technologies|Bengaluru|2 weeks
+ALL-yash-IN-2|4502439385|IBM Sterling Integrator / B2B Developer Job|YASH Technologies|Bengaluru|1 week
+ALL-yash-IN-2|4497422064|Contractor - Workday - Integrations Job|YASH Technologies|Hyderabad|3 weeks
+ALL-yash-IN-2|4498710558|Sr. Software Engineer - Mechanical Design Engineering Job|YASH Technologies|Bengaluru|2 weeks
+ALL-yash-IN-2|4504035461|UI Lead - React Job|YASH Technologies|Pune Division|1 week
+ALL-yash-IN-2|4505242525|Sr. Software Engineer - Java+React +AWS Job|YASH Technologies|Pune Division|5 days
+ALL-yash-IN-2|4500903815|Sr. Software Engineer - MS Power Platform Job|YASH Technologies|Pune Division|2 weeks
+ALL-yash-IN-2|4502907850|Sr. Software Engineer - Palantir Job|YASH Technologies|Bengaluru|1 week
+ALL-yash-IN-2|4497197800|Sr. Software Engineer - Automation Testing Job|YASH Technologies|Bengaluru|3 weeks
+ALL-yash-IN-2|4500911462|Tech Lead - Databricks AI   Data Architect Job|YASH Technologies|Pune Division|2 weeks
+ALL-yash-IN-2|4499382084|Sr. Software Engineer - Dot Net Job|YASH Technologies|Bengaluru|3 weeks
+ALL-yash-IN-2|4502352863|Consultant - Low Code Automation Job|YASH Technologies|Pune Division|1 week
+ALL-yash-IN-2|4504031591|Associate Lead Consultant - Cyber Security Job|YASH Technologies|Bengaluru|1 week
+ALL-yash-IN-2|4499758749|Data Analyst - Databricks Job|YASH Technologies|Bengaluru|2 weeks
+ALL-yash-IN-2|4505565538|Sr. Software Engineer - Mendix Job|YASH Technologies|Bengaluru|2 days
+ALL-yash-IN-2|4501237688|Presales / Solutions Architect - Cybersecurity Job|YASH Technologies|Bengaluru|2 weeks
+ALL-yash-IN-2|4506228589|Tech Lead - Atlan Job|YASH Technologies|Pune Division|1 day
+ALL-yash-IN-3|4502959113|Associate Lead Consultant - S/4 HANA SD Public Cloud Job|YASH Technologies|Hyderabad|1 week
+ALL-yash-IN-3|4497419222|Sr. Software Engineer - Full Stack development-Java Job|YASH Technologies|Pune Division|3 weeks
+ALL-yash-IN-3|4506222670|Sr. Manager - Customer Service Management (CSM) Job|YASH Technologies|Bengaluru|1 day
+ALL-yash-IN-3|4504689725|Software Engineer - Power BI Job|YASH Technologies|Hyderabad|1 week
+ALL-yash-IN-3|4505596262|Solution Architect - UiPath Test Automation Job|YASH Technologies|Bengaluru|2 days
+ALL-yash-IN-3|4500983176|SAP Order to Cash Analyst Job|YASH Technologies|Pune Division|2 weeks
+ALL-yash-IN-3|4495176346|Sr. Consultant - SAP Datasphere Job|YASH Technologies|Bengaluru|1 month
+ALL-yash-IN-3|4502368196|Software Engineer - AVEVA PI Job|YASH Technologies|Bengaluru|1 week
+ALL-yash-IN-3|4504662602|Sr. Test Engineer - API Testing Job|YASH Technologies|Pune Division|1 week
+ALL-yash-IN-3|4504462855|Consultant - TOSCA Job|YASH Technologies|Pune Division|1 week
+ALL-yash-IN-3|4497506579|Consultant - Server Management Job|YASH Technologies|Bengaluru|3 weeks
+ALL-yash-IN-3|4506515449|Contractor - SAP SuccessFactors Job|YASH Technologies|Bengaluru|17 hours
+ALL-yash-IN-3|4502108577|Sr. Software Engineer - Mendix Job|YASH Technologies|Bengaluru|2 weeks
+ALL-yash-IN-3|4502909749|Project Manager - SAP S/4HANA Security   GRC Job|YASH Technologies|Hyderabad|1 week
+ALL-yash-IN-3|4506520193|Contractor - SAP GTS Job|YASH Technologies|Hyderabad|17 hours
+ALL-yash-IN-3|4502365256|Consultant - SAP ABAP Job|YASH Technologies|Pune Division|1 week
+ALL-yash-IN-3|4505860885|Consultant - Service Now ITSM Job|YASH Technologies|Bengaluru|1 day
+ALL-yash-IN-3|4498713431|Consultant - SAP ABAP Job|YASH Technologies|Bengaluru|2 weeks
+ALL-yash-IN-3|4504985431|Independent Contractor - Operating Systems: Windows Job|YASH Technologies|Indore|6 days
+ALL-yash-IN-3|4504986435|Tech Lead - .Net Core Job|YASH Technologies|Indore|6 days
+ALL-yash-IN-3|4498482747|Consultant - SAP FICO Job|YASH Technologies|Bengaluru|3 weeks
+ALL-yash-IN-3|4498476969|Consultant - SAP Basis Job|YASH Technologies|Bengaluru|3 weeks
+ALL-yash-IN-3|4500977425|Consultant - SAP SD Job|YASH Technologies|Bengaluru|2 weeks
+ALL-yash-IN-3|4499757764|Technical Architect - EDW Migration, Snowflake, Microsoft Fabric   SQL Server Job|YASH Technologies|Pune Division|2 weeks
+ALL-yash-IN-3|4505566487|Sr. Project Coordinator - Operational Governance Job|YASH Technologies|Hyderabad|2 days
+ALL-yash-IN-4|4502114302|Sr. Consultant - SAP FICO Job|YASH Technologies|Pune Division|2 weeks
+ALL-yash-IN-4|4500135156|Sr. Consultant - Kinaxis Job|YASH Technologies|Pune Division|2 weeks
+ALL-yash-IN-4|4500918145|Project Manager - Scrum Master Job|YASH Technologies|Pune Division|2 weeks
+ALL-yash-IN-4|4498095979|Consultant - SAP EWM Job|YASH Technologies|Hyderabad|3 weeks
+ALL-yash-IN-4|4504676078|Sr. Test Lead - Manual + Automation Job|YASH Technologies|Pune Division|1 week
+ALL-yash-IN-4|4502368199|Sr. Consultant - SAP BTP Job|YASH Technologies|Hyderabad|1 week
+ALL-yash-IN-4|4504662603|Module Lead - SnowFlake Job|YASH Technologies|Hyderabad|1 week
+ALL-yash-IN-4|4503657815|Sr. Project Manager - SAP Project Manager Job|YASH Technologies|Pune/Pimpri-Chinchwad Area|1 week
+ALL-yash-IN-4|4505801147|Program Manager - ServiceNow Job|YASH Technologies|Hyderabad|2 days
+ALL-yash-IN-4|4502369161|Sr. Consultant - SAP ABAP Job|YASH Technologies|Pune Division|1 week
+ALL-yash-IN-4|4497407798|UI Specialist - Angular Job|YASH Technologies|Pune Division|3 weeks
+ALL-yash-IN-4|4501290165|Consultant - Unified Endpoint Management Job|YASH Technologies|Bengaluru|2 weeks
+ALL-yash-IN-4|4501293099|Sr.Project Manager - SAP Project Manager Public Cloud Job|YASH Technologies|Hyderabad|2 weeks
+ALL-yash-IN-4|4502351967|UI Lead - React Job|YASH Technologies|Bengaluru|1 week
+ALL-yash-IN-4|4502954295|Consultant - Server Management Job|YASH Technologies|Bengaluru|1 week
+ALL-yash-IN-4|4499381114|Consultant - Procurement Job|YASH Technologies|Bengaluru|3 weeks
+ALL-yash-IN-4|4502352862|Consultant - SAP ABAP EWM Job|YASH Technologies|Pune Division|1 week
+ALL-yash-IN-4|4499374252|Sr. Consultant - SAP SAC Job|YASH Technologies|Pune Division|3 weeks
+ALL-yash-IN-4|4498097921|Module Lead - Service Now ITSM Job|YASH Technologies|Pune Division|3 weeks
+ALL-yash-IN-4|4501458624|Consultant - Security - S4HANA Job|YASH Technologies|Hyderabad|2 weeks
+ALL-yash-IN-4|4504665517|Contractor - UKG Payroll Job|YASH Technologies|Bengaluru|1 week
+ALL-yash-IN-4|4504987333|Tech Lead - Full Stack Job|YASH Technologies|Pune Division|6 days
+ALL-yash-IN-4|4504482103|Sr. Consultant - Checkpoint Firewall Job|YASH Technologies|Bengaluru|1 week
+ALL-yash-IN-4|4500965829|Sr. Consultant - SAP FICO Job|YASH Technologies|Pune Division|2 weeks
+ALL-yash-IN-4|4504462854|Sr. Consultant - Server Support Job|YASH Technologies|Bengaluru|1 week
+ALL-yash-IN-5|4497128781|Consultant - SAP (SuccessFactors)- LMS Job|YASH Technologies|Pune Division|3 weeks
+ALL-yash-IN-5|4502110490|Lead Consultant - S/4 HANA FICO Job|YASH Technologies|Pune/Pimpri-Chinchwad Area|2 weeks
+ALL-yash-IN-5|4502372038|Consultant - SAP SAC Job|YASH Technologies|Pune Division|1 week
+ALL-yash-IN-5|4497125897|Sr. Consultant - SAP WM Job|YASH Technologies|Bengaluru|3 weeks
+ALL-yash-IN-5|4502112392|Associate Lead Consultant - SAP ECC Job|YASH Technologies|Hyderabad|2 weeks
+ALL-yash-IN-5|4500130335|Sr. Consultant - SAP SuccessFactors Job|YASH Technologies|Bengaluru|2 weeks
+ALL-yash-IN-5|4500981248|SAP - Data Conversion Analyst Job|YASH Technologies|Pune Division|2 weeks
+ALL-yash-IN-5|4502141841|Module Lead - IBM I Series/AS400 Job|YASH Technologies|Hyderabad|2 weeks
+ALL-yash-IN-5|4498698787|Consultant - SAP PP Job|YASH Technologies|Bengaluru|3 weeks
+ALL-yash-IN-5|4505595283|Sr. Project Coordinator - Project Management Job|YASH Technologies|Bengaluru|2 days
+ALL-yash-IN-5|4505593371|Module Lead - Java Job|YASH Technologies|Bengaluru|2 days
+ALL-yash-IN-5|4500983178|Sr. Consultant - SAP ABAP RICEFW Job|YASH Technologies|Pune Division|2 weeks
+ALL-yash-IN-5|4504483042|Consultant - Desktop Administration Job|YASH Technologies|Bengaluru|1 week
+ALL-yash-IN-5|4502950603|Sr. Consultant - Service Management - Public Cloud Job|YASH Technologies|Hyderabad|1 week
+ALL-yash-IN-5|4498696918|Module Lead - DB2 Job|YASH Technologies|Pune Division|3 weeks
+ALL-yash-IN-5|4499692867|Associate Lead Consultant - S/4HANA   GRC Job|YASH Technologies|Hyderabad|2 weeks
+ALL-yash-IN-5|4501235727|Consultant - SAP SD Job|YASH Technologies|Bengaluru|2 weeks
+ALL-yash-IN-5|4500900483|Associate Lead Consultant - Microsoft Dynamics 365 Job|YASH Technologies|Pune Division|2 weeks
+ALL-yash-IN-5|4499006440|Consultant - Microsoft Dynamics 365 Job|YASH Technologies|Pune Division|3 weeks
+ALL-yash-IN-5|4501459541|Associate Consultant - BTP BPA Job|YASH Technologies|Hyderabad|2 weeks
+ALL-yash-IN-5|4498097922|Associate Consultant - SAP MDG Job|YASH Technologies|Hyderabad|3 weeks
+ALL-yash-IN-5|4506214967|Consultant - SAP Security Job|YASH Technologies|Bengaluru|1 day
+ALL-yash-IN-5|4502441424|Sr. Consultant - Tricentis TOSCA Job|YASH Technologies|Pune Division|1 week
+ALL-yash-IN-5|4495162918|- SAP Datasphere Job|YASH Technologies|Hyderabad|1 month
+ALL-yash-IN-5|4499002658|Tech Lead - Dot Net Job|YASH Technologies|Bengaluru|3 weeks
+ALL-yash-IN-6|4504658799|Sr. Test Engineer - Commercialisation Job|YASH Technologies|Pune Division|1 week
+ALL-yash-IN-6|4502447238|Sr. Consultant - Tricentis TOSCA Job|YASH Technologies|Pune Division|1 week
+ALL-yash-IN-6|4502961088|Lead Consultant - S/4 HANA MM/WM Job|YASH Technologies|Hyderabad|1 week
+ALL-yash-IN-6|4500129352|Associate Lead Consultant - Smart Recruiter Job|YASH Technologies|Bengaluru|2 weeks
+ALL-yash-IN-6|4502961087|Lead Consultant - S/4 HANA FICO Public cloud Job|YASH Technologies|Hyderabad|1 week
+ALL-yash-IN-6|4505591456|Associate Lead Consultant - SAP SD Job|YASH Technologies|Hyderabad|2 days
+ALL-yash-IN-6|4506232331|Consultant - SAP MM Job|YASH Technologies|Bengaluru|1 day
+ALL-yash-IN-6|4502371088|Sr. Consultant - SAP Vistex ABAP Job|YASH Technologies|Pune Division|1 week
+ALL-yash-IN-6|4504478137|Associate Lead Consultant - SAP Basis HANA Job|YASH Technologies|Hyderabad|1 week
+ALL-yash-IN-6|4505588567|Associate Trainee - SAP (SuccessFactors)- PM GM Job|YASH Technologies|Hyderabad|2 days
+ALL-yash-IN-6|4495165837|- SAC Planning Job|YASH Technologies|Hyderabad|1 month
+ALL-yash-IN-6|4501252216|Lead Consultant - SAP Controlling (CO) Job|YASH Technologies|Bengaluru|2 weeks
+ALL-yash-IN-6|4502372039|Sr. Consultant - ABAP CDS Views Job|YASH Technologies|Hyderabad|1 week
+ALL-yash-IN-6|4502959112|Associate Lead Consultant - S/4 HANA PS Public Cloud Job|YASH Technologies|Hyderabad|1 week
+ALL-jadeglobal-US-2|4505591907|Senior Workday Financials O2C Lead|Jade Global|San Francisco Bay Area (On-site)|2 days
+ALL-jadeglobal-US-2|4504128939|Senior Workday Financials O2C Lead|Jade Global|San Jose, CA|1 week
+ALL-jadeglobal-US-2|4504601494|Oracle SCM Functional Architect |Oracle SCM Functional Architect|Jade Global|1 week
+ALL-jadeglobal-US-2|4502127884|Oracle Fusion Finance Functional Lead / SME|Jade Global|San Jose, CA (On-site)|2 weeks
+ALL-jadeglobal-US-2|4504611099|Lead Oracle Fusion Financials Consultant (CPA)|Jade Global|San Jose, CA (Remote)|1 week
+ALL-jadeglobal-US-2|4497548284|Lead Specialist – Talent Acquisition|Jade Global|San Jose, CA (On-site)|3 weeks
+ALL-jadeglobal-US-2|4494955725|Workday Finance Functional Consultant |Workday Finance Functional Consultant|Jade Global|2 weeks
+ALL-jadeglobal-US-2|4502463560|Lead Specialist – Talent Acquisition |Lead Specialist – Talent Acquisition|Jade Global|1 week
+ALL-jadeglobal-US-2|4499074190|Lead Specialist – Talent Acquisition|Jade Global|San Jose, CA (On-site)|3 weeks
+ALL-yash-US-1|4499352732|Delivery Manager- Data   Analytics|YASH Technologies|Chicago, IL (On-site)|3 weeks
+ALL-yash-US-1|4499350763|Solutions Architect|YASH Technologies|Dallas, TX (On-site)|3 weeks
+ALL-yash-US-1|4499366290|Snowflake Lead with AWS |Snowflake Lead with AWS|YASH Technologies|3 weeks
+ALL-yash-US-1|4499361370|MDM Architect|YASH Technologies|Chicago, IL (On-site)|3 weeks
+ALL-yash-US-1|4497193876|Delivery Manager|YASH Technologies|Peoria, IL (On-site)|3 weeks
+ALL-yash-US-1|4501816892|Databrick Engineer|YASH Technologies|Dallas, TX (On-site)|2 weeks
+ALL-yash-US-1|4496957526|Snowflake Lead|YASH Technologies|Peoria, IL (On-site)|1 month
+ALL-yash-US-1|4494004606|Delivery Manager, Data   Analytics|YASH Technologies|Minneapolis, MN (On-site)|3 weeks
+ALL-yash-US-1|4501819744|Data Governance Manager|YASH Technologies|Illinois, United States (On-site)|2 weeks
+ALL-yash-US-1|4496911920|Data   Analytics Presales |Data   Analytics Presales|YASH Technologies|1 month
+ALL-yash-US-1|4499361533|Senior Sap Project Manager|YASH Technologies|United States (Remote)|3 weeks
+ALL-yash-US-1|4500515155|Client Partner|YASH Technologies|Peoria, IL (Hybrid)|2 weeks
+ALL-yash-US-1|4506258229|SAP FICO Architect|YASH Technologies|New Jersey, United States (Hybrid)|1 day
+ALL-yash-US-1|4502941560|Stibo MDM Architect|YASH Technologies|Minneapolis, MN (On-site)|1 week
+ALL-yash-US-1|4498484441|SAP Project Manager with S/4 Hana|YASH Technologies|United States (Remote)|3 weeks
+ALL-yash-US-1|4488376305|MDM Presales   Delivery|YASH Technologies|Illinois, United States (On-site)|3 weeks
+ALL-yash-US-1|4461342300|Strategic Talent Acquisition Lead|YASH Technologies|Greater Chicago Area (Hybrid)|1 week
+ALL-yash-US-1|4499705993|Director, People   Organization|YASH Technologies|Oakbrook Terrace, IL (Hybrid)|2 weeks
+ALL-yash-US-1|4499754413|Sap Finance Control Architect|YASH Technologies|East Moline, IL (On-site)|2 weeks
+ALL-yash-US-1|4505811689|SAP Talent Acquisition Specialist / SAP Recruiter|YASH Technologies|Princeton, NJ (On-site)|2 days
+ALL-yash-US-1|4501822096|Sap Finance Control Consultant|YASH Technologies|United States (Remote)|2 weeks
+ALL-yash-US-1|4502940771|Senior Cyber Security Advisory Lead|YASH Technologies|Chicago, IL (On-site)|1 week
