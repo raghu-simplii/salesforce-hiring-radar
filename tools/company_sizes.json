@@ -159,7 +159,8 @@
   "Zekelman Industries": 2300,
   "The RealReal": 3140,
   "Xclusive homes Realty": 16,
-  "The Jewish Community Center of Greater Baltimore": 356
+  "The Jewish Community Center of Greater Baltimore": 356,
+  "Creative Risk Solutions (CRS)": 114
  },
  "name_fixes": {
   "Robinson   Henry, P.C.": "Robinson & Henry, P.C.",
@@ -299,7 +300,9 @@
    "MeeBoss",
    "Morph Enterprise",
    "PROLIM Global Corporation",
-   "VivSoft Technologies"
+   "VivSoft Technologies",
+   "Indotronix",
+   "MindTech Hub"
   ],
   "over_5000_employees": [
    "Associa",
